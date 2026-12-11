@@ -31,3 +31,6 @@ logs/
 __pycache__/
 .DS_Store
 Thumbs.db
+tmp_*/
+results/salmon_validation/
+data/metadata/cohort_summary.txt
