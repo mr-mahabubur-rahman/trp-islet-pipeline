@@ -1,0 +1,14 @@
+sample_id,gsm_id,srr_id,cell_type,donor_age,donor_sex,library_layout,prep_method
+alpha_01,GSM1649198,SRR1951548,alpha,,,PAIRED,TruSeq
+alpha_03,GSM1649199,SRR1951549,alpha,,,PAIRED,TruSeq
+alpha_04,GSM1649200,SRR1951550,alpha,,,PAIRED,Ovation
+alpha_05,GSM1649201,SRR1951551,alpha,,,PAIRED,Ovation
+alpha_06,GSM1649202,SRR1951552,alpha,,,PAIRED,Ovation
+alpha_07,GSM1649203,SRR1951553,alpha,,,PAIRED,Ovation
+beta_01,GSM1649191,SRR1951541,beta,,,PAIRED,TruSeq
+beta_02,GSM1649192,SRR1951542,beta,,,PAIRED,TruSeq
+beta_03,GSM1649193,SRR1951543,beta,,,PAIRED,TruSeq
+beta_04,GSM1649194,SRR1951544,beta,,,PAIRED,Ovation
+beta_05,GSM1649195,SRR1951545,beta,,,PAIRED,Ovation
+beta_06,GSM1649196,SRR1951546,beta,,,PAIRED,Ovation
+beta_07,GSM1649197,SRR1951547,beta,,,PAIRED,Ovation

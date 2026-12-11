@@ -1,0 +1,556 @@
+=== Verifying 26 raw FASTQ files ===
+=== Step 2: QC & Trimming ===
+>>> Running FastQC on raw reads
+Started analysis of alpha_01_R1.fastq.gz
+Approx 5% complete for alpha_01_R1.fastq.gz
+Approx 10% complete for alpha_01_R1.fastq.gz
+Approx 15% complete for alpha_01_R1.fastq.gz
+Approx 20% complete for alpha_01_R1.fastq.gz
+Approx 25% complete for alpha_01_R1.fastq.gz
+Approx 30% complete for alpha_01_R1.fastq.gz
+Approx 35% complete for alpha_01_R1.fastq.gz
+Approx 40% complete for alpha_01_R1.fastq.gz
+Approx 45% complete for alpha_01_R1.fastq.gz
+Approx 50% complete for alpha_01_R1.fastq.gz
+Approx 55% complete for alpha_01_R1.fastq.gz
+Approx 60% complete for alpha_01_R1.fastq.gz
+Approx 65% complete for alpha_01_R1.fastq.gz
+Approx 70% complete for alpha_01_R1.fastq.gz
+Approx 75% complete for alpha_01_R1.fastq.gz
+Approx 80% complete for alpha_01_R1.fastq.gz
+Approx 85% complete for alpha_01_R1.fastq.gz
+Approx 90% complete for alpha_01_R1.fastq.gz
+Approx 95% complete for alpha_01_R1.fastq.gz
+Analysis complete for alpha_01_R1.fastq.gz
+Started analysis of alpha_01_R2.fastq.gz
+Approx 5% complete for alpha_01_R2.fastq.gz
+Approx 10% complete for alpha_01_R2.fastq.gz
+Approx 15% complete for alpha_01_R2.fastq.gz
+Approx 20% complete for alpha_01_R2.fastq.gz
+Approx 25% complete for alpha_01_R2.fastq.gz
+Approx 30% complete for alpha_01_R2.fastq.gz
+Approx 35% complete for alpha_01_R2.fastq.gz
+Approx 40% complete for alpha_01_R2.fastq.gz
+Approx 45% complete for alpha_01_R2.fastq.gz
+Approx 50% complete for alpha_01_R2.fastq.gz
+Approx 55% complete for alpha_01_R2.fastq.gz
+Approx 60% complete for alpha_01_R2.fastq.gz
+Approx 65% complete for alpha_01_R2.fastq.gz
+Approx 70% complete for alpha_01_R2.fastq.gz
+Approx 75% complete for alpha_01_R2.fastq.gz
+Approx 80% complete for alpha_01_R2.fastq.gz
+Approx 85% complete for alpha_01_R2.fastq.gz
+Approx 90% complete for alpha_01_R2.fastq.gz
+Approx 95% complete for alpha_01_R2.fastq.gz
+Analysis complete for alpha_01_R2.fastq.gz
+Started analysis of alpha_03_R1.fastq.gz
+Approx 5% complete for alpha_03_R1.fastq.gz
+Approx 10% complete for alpha_03_R1.fastq.gz
+Approx 15% complete for alpha_03_R1.fastq.gz
+Approx 20% complete for alpha_03_R1.fastq.gz
+Approx 25% complete for alpha_03_R1.fastq.gz
+Approx 30% complete for alpha_03_R1.fastq.gz
+Approx 35% complete for alpha_03_R1.fastq.gz
+Approx 40% complete for alpha_03_R1.fastq.gz
+Approx 45% complete for alpha_03_R1.fastq.gz
+Approx 50% complete for alpha_03_R1.fastq.gz
+Approx 55% complete for alpha_03_R1.fastq.gz
+Approx 60% complete for alpha_03_R1.fastq.gz
+Approx 65% complete for alpha_03_R1.fastq.gz
+Approx 70% complete for alpha_03_R1.fastq.gz
+Approx 75% complete for alpha_03_R1.fastq.gz
+Approx 80% complete for alpha_03_R1.fastq.gz
+Approx 85% complete for alpha_03_R1.fastq.gz
+Approx 90% complete for alpha_03_R1.fastq.gz
+Approx 95% complete for alpha_03_R1.fastq.gz
+Analysis complete for alpha_03_R1.fastq.gz
+Started analysis of alpha_03_R2.fastq.gz
+Approx 5% complete for alpha_03_R2.fastq.gz
+Approx 10% complete for alpha_03_R2.fastq.gz
+Approx 15% complete for alpha_03_R2.fastq.gz
+Approx 20% complete for alpha_03_R2.fastq.gz
+Approx 25% complete for alpha_03_R2.fastq.gz
+Approx 30% complete for alpha_03_R2.fastq.gz
+Approx 35% complete for alpha_03_R2.fastq.gz
+Approx 40% complete for alpha_03_R2.fastq.gz
+Approx 45% complete for alpha_03_R2.fastq.gz
+Approx 50% complete for alpha_03_R2.fastq.gz
+Approx 55% complete for alpha_03_R2.fastq.gz
+Approx 60% complete for alpha_03_R2.fastq.gz
+Approx 65% complete for alpha_03_R2.fastq.gz
+Approx 70% complete for alpha_03_R2.fastq.gz
+Approx 75% complete for alpha_03_R2.fastq.gz
+Approx 80% complete for alpha_03_R2.fastq.gz
+Approx 85% complete for alpha_03_R2.fastq.gz
+Approx 90% complete for alpha_03_R2.fastq.gz
+Approx 95% complete for alpha_03_R2.fastq.gz
+Analysis complete for alpha_03_R2.fastq.gz
+Started analysis of alpha_04_R1.fastq.gz
+Approx 5% complete for alpha_04_R1.fastq.gz
+Approx 10% complete for alpha_04_R1.fastq.gz
+Approx 15% complete for alpha_04_R1.fastq.gz
+Approx 20% complete for alpha_04_R1.fastq.gz
+Approx 25% complete for alpha_04_R1.fastq.gz
+Approx 30% complete for alpha_04_R1.fastq.gz
+Approx 35% complete for alpha_04_R1.fastq.gz
+Approx 40% complete for alpha_04_R1.fastq.gz
+Approx 45% complete for alpha_04_R1.fastq.gz
+Approx 50% complete for alpha_04_R1.fastq.gz
+Approx 55% complete for alpha_04_R1.fastq.gz
+Approx 60% complete for alpha_04_R1.fastq.gz
+Approx 65% complete for alpha_04_R1.fastq.gz
+Approx 70% complete for alpha_04_R1.fastq.gz
+Approx 75% complete for alpha_04_R1.fastq.gz
+Approx 80% complete for alpha_04_R1.fastq.gz
+Approx 85% complete for alpha_04_R1.fastq.gz
+Approx 90% complete for alpha_04_R1.fastq.gz
+Approx 95% complete for alpha_04_R1.fastq.gz
+Analysis complete for alpha_04_R1.fastq.gz
+Started analysis of alpha_04_R2.fastq.gz
+Approx 5% complete for alpha_04_R2.fastq.gz
+Approx 10% complete for alpha_04_R2.fastq.gz
+Approx 15% complete for alpha_04_R2.fastq.gz
+Approx 20% complete for alpha_04_R2.fastq.gz
+Approx 25% complete for alpha_04_R2.fastq.gz
+Approx 30% complete for alpha_04_R2.fastq.gz
+Approx 35% complete for alpha_04_R2.fastq.gz
+Approx 40% complete for alpha_04_R2.fastq.gz
+Approx 45% complete for alpha_04_R2.fastq.gz
+Approx 50% complete for alpha_04_R2.fastq.gz
+Approx 55% complete for alpha_04_R2.fastq.gz
+Approx 60% complete for alpha_04_R2.fastq.gz
+Approx 65% complete for alpha_04_R2.fastq.gz
+Approx 70% complete for alpha_04_R2.fastq.gz
+Approx 75% complete for alpha_04_R2.fastq.gz
+Approx 80% complete for alpha_04_R2.fastq.gz
+Approx 85% complete for alpha_04_R2.fastq.gz
+Approx 90% complete for alpha_04_R2.fastq.gz
+Approx 95% complete for alpha_04_R2.fastq.gz
+Analysis complete for alpha_04_R2.fastq.gz
+Started analysis of alpha_05_R1.fastq.gz
+Approx 5% complete for alpha_05_R1.fastq.gz
+Approx 10% complete for alpha_05_R1.fastq.gz
+Approx 15% complete for alpha_05_R1.fastq.gz
+Approx 20% complete for alpha_05_R1.fastq.gz
+Approx 25% complete for alpha_05_R1.fastq.gz
+Approx 30% complete for alpha_05_R1.fastq.gz
+Approx 35% complete for alpha_05_R1.fastq.gz
+Approx 40% complete for alpha_05_R1.fastq.gz
+Approx 45% complete for alpha_05_R1.fastq.gz
+Approx 50% complete for alpha_05_R1.fastq.gz
+Approx 55% complete for alpha_05_R1.fastq.gz
+Approx 60% complete for alpha_05_R1.fastq.gz
+Approx 65% complete for alpha_05_R1.fastq.gz
+Approx 70% complete for alpha_05_R1.fastq.gz
+Approx 75% complete for alpha_05_R1.fastq.gz
+Approx 80% complete for alpha_05_R1.fastq.gz
+Approx 85% complete for alpha_05_R1.fastq.gz
+Approx 90% complete for alpha_05_R1.fastq.gz
+Approx 95% complete for alpha_05_R1.fastq.gz
+Analysis complete for alpha_05_R1.fastq.gz
+Started analysis of alpha_05_R2.fastq.gz
+Approx 5% complete for alpha_05_R2.fastq.gz
+Approx 10% complete for alpha_05_R2.fastq.gz
+Approx 15% complete for alpha_05_R2.fastq.gz
+Approx 20% complete for alpha_05_R2.fastq.gz
+Approx 25% complete for alpha_05_R2.fastq.gz
+Approx 30% complete for alpha_05_R2.fastq.gz
+Approx 35% complete for alpha_05_R2.fastq.gz
+Approx 40% complete for alpha_05_R2.fastq.gz
+Approx 45% complete for alpha_05_R2.fastq.gz
+Approx 50% complete for alpha_05_R2.fastq.gz
+Approx 55% complete for alpha_05_R2.fastq.gz
+Approx 60% complete for alpha_05_R2.fastq.gz
+Approx 65% complete for alpha_05_R2.fastq.gz
+Approx 70% complete for alpha_05_R2.fastq.gz
+Approx 75% complete for alpha_05_R2.fastq.gz
+Approx 80% complete for alpha_05_R2.fastq.gz
+Approx 85% complete for alpha_05_R2.fastq.gz
+Approx 90% complete for alpha_05_R2.fastq.gz
+Approx 95% complete for alpha_05_R2.fastq.gz
+Analysis complete for alpha_05_R2.fastq.gz
+Started analysis of alpha_06_R1.fastq.gz
+Approx 5% complete for alpha_06_R1.fastq.gz
+Approx 10% complete for alpha_06_R1.fastq.gz
+Approx 15% complete for alpha_06_R1.fastq.gz
+Approx 20% complete for alpha_06_R1.fastq.gz
+Approx 25% complete for alpha_06_R1.fastq.gz
+Approx 30% complete for alpha_06_R1.fastq.gz
+Approx 35% complete for alpha_06_R1.fastq.gz
+Approx 40% complete for alpha_06_R1.fastq.gz
+Approx 45% complete for alpha_06_R1.fastq.gz
+Approx 50% complete for alpha_06_R1.fastq.gz
+Approx 55% complete for alpha_06_R1.fastq.gz
+Approx 60% complete for alpha_06_R1.fastq.gz
+Approx 65% complete for alpha_06_R1.fastq.gz
+Approx 70% complete for alpha_06_R1.fastq.gz
+Approx 75% complete for alpha_06_R1.fastq.gz
+Approx 80% complete for alpha_06_R1.fastq.gz
+Approx 85% complete for alpha_06_R1.fastq.gz
+Approx 90% complete for alpha_06_R1.fastq.gz
+Approx 95% complete for alpha_06_R1.fastq.gz
+Analysis complete for alpha_06_R1.fastq.gz
+Started analysis of alpha_06_R2.fastq.gz
+Approx 5% complete for alpha_06_R2.fastq.gz
+Approx 10% complete for alpha_06_R2.fastq.gz
+Approx 15% complete for alpha_06_R2.fastq.gz
+Approx 20% complete for alpha_06_R2.fastq.gz
+Approx 25% complete for alpha_06_R2.fastq.gz
+Approx 30% complete for alpha_06_R2.fastq.gz
+Approx 35% complete for alpha_06_R2.fastq.gz
+Approx 40% complete for alpha_06_R2.fastq.gz
+Approx 45% complete for alpha_06_R2.fastq.gz
+Approx 50% complete for alpha_06_R2.fastq.gz
+Approx 55% complete for alpha_06_R2.fastq.gz
+Approx 60% complete for alpha_06_R2.fastq.gz
+Approx 65% complete for alpha_06_R2.fastq.gz
+Approx 70% complete for alpha_06_R2.fastq.gz
+Approx 75% complete for alpha_06_R2.fastq.gz
+Approx 80% complete for alpha_06_R2.fastq.gz
+Approx 85% complete for alpha_06_R2.fastq.gz
+Approx 90% complete for alpha_06_R2.fastq.gz
+Approx 95% complete for alpha_06_R2.fastq.gz
+Analysis complete for alpha_06_R2.fastq.gz
+Started analysis of alpha_07_R1.fastq.gz
+Approx 5% complete for alpha_07_R1.fastq.gz
+Approx 10% complete for alpha_07_R1.fastq.gz
+Approx 15% complete for alpha_07_R1.fastq.gz
+Approx 20% complete for alpha_07_R1.fastq.gz
+Approx 25% complete for alpha_07_R1.fastq.gz
+Approx 30% complete for alpha_07_R1.fastq.gz
+Approx 35% complete for alpha_07_R1.fastq.gz
+Approx 40% complete for alpha_07_R1.fastq.gz
+Approx 45% complete for alpha_07_R1.fastq.gz
+Approx 50% complete for alpha_07_R1.fastq.gz
+Approx 55% complete for alpha_07_R1.fastq.gz
+Approx 60% complete for alpha_07_R1.fastq.gz
+Approx 65% complete for alpha_07_R1.fastq.gz
+Approx 70% complete for alpha_07_R1.fastq.gz
+Approx 75% complete for alpha_07_R1.fastq.gz
+Approx 80% complete for alpha_07_R1.fastq.gz
+Approx 85% complete for alpha_07_R1.fastq.gz
+Approx 90% complete for alpha_07_R1.fastq.gz
+Approx 95% complete for alpha_07_R1.fastq.gz
+Analysis complete for alpha_07_R1.fastq.gz
+Started analysis of alpha_07_R2.fastq.gz
+Approx 5% complete for alpha_07_R2.fastq.gz
+Approx 10% complete for alpha_07_R2.fastq.gz
+Approx 15% complete for alpha_07_R2.fastq.gz
+Approx 20% complete for alpha_07_R2.fastq.gz
+Approx 25% complete for alpha_07_R2.fastq.gz
+Approx 30% complete for alpha_07_R2.fastq.gz
+Approx 35% complete for alpha_07_R2.fastq.gz
+Approx 40% complete for alpha_07_R2.fastq.gz
+Approx 45% complete for alpha_07_R2.fastq.gz
+Approx 50% complete for alpha_07_R2.fastq.gz
+Approx 55% complete for alpha_07_R2.fastq.gz
+Approx 60% complete for alpha_07_R2.fastq.gz
+Approx 65% complete for alpha_07_R2.fastq.gz
+Approx 70% complete for alpha_07_R2.fastq.gz
+Approx 75% complete for alpha_07_R2.fastq.gz
+Approx 80% complete for alpha_07_R2.fastq.gz
+Approx 85% complete for alpha_07_R2.fastq.gz
+Approx 90% complete for alpha_07_R2.fastq.gz
+Approx 95% complete for alpha_07_R2.fastq.gz
+Analysis complete for alpha_07_R2.fastq.gz
+Started analysis of beta_01_R1.fastq.gz
+Approx 5% complete for beta_01_R1.fastq.gz
+Approx 10% complete for beta_01_R1.fastq.gz
+Approx 15% complete for beta_01_R1.fastq.gz
+Approx 20% complete for beta_01_R1.fastq.gz
+Approx 25% complete for beta_01_R1.fastq.gz
+Approx 30% complete for beta_01_R1.fastq.gz
+Approx 35% complete for beta_01_R1.fastq.gz
+Approx 40% complete for beta_01_R1.fastq.gz
+Approx 45% complete for beta_01_R1.fastq.gz
+Approx 50% complete for beta_01_R1.fastq.gz
+Approx 55% complete for beta_01_R1.fastq.gz
+Approx 60% complete for beta_01_R1.fastq.gz
+Approx 65% complete for beta_01_R1.fastq.gz
+Approx 70% complete for beta_01_R1.fastq.gz
+Approx 75% complete for beta_01_R1.fastq.gz
+Approx 80% complete for beta_01_R1.fastq.gz
+Approx 85% complete for beta_01_R1.fastq.gz
+Approx 90% complete for beta_01_R1.fastq.gz
+Approx 95% complete for beta_01_R1.fastq.gz
+Analysis complete for beta_01_R1.fastq.gz
+Started analysis of beta_01_R2.fastq.gz
+Approx 5% complete for beta_01_R2.fastq.gz
+Approx 10% complete for beta_01_R2.fastq.gz
+Approx 15% complete for beta_01_R2.fastq.gz
+Approx 20% complete for beta_01_R2.fastq.gz
+Approx 25% complete for beta_01_R2.fastq.gz
+Approx 30% complete for beta_01_R2.fastq.gz
+Approx 35% complete for beta_01_R2.fastq.gz
+Approx 40% complete for beta_01_R2.fastq.gz
+Approx 45% complete for beta_01_R2.fastq.gz
+Approx 50% complete for beta_01_R2.fastq.gz
+Approx 55% complete for beta_01_R2.fastq.gz
+Approx 60% complete for beta_01_R2.fastq.gz
+Approx 65% complete for beta_01_R2.fastq.gz
+Approx 70% complete for beta_01_R2.fastq.gz
+Approx 75% complete for beta_01_R2.fastq.gz
+Approx 80% complete for beta_01_R2.fastq.gz
+Approx 85% complete for beta_01_R2.fastq.gz
+Approx 90% complete for beta_01_R2.fastq.gz
+Approx 95% complete for beta_01_R2.fastq.gz
+Analysis complete for beta_01_R2.fastq.gz
+Started analysis of beta_02_R1.fastq.gz
+Approx 5% complete for beta_02_R1.fastq.gz
+Approx 10% complete for beta_02_R1.fastq.gz
+Approx 15% complete for beta_02_R1.fastq.gz
+Approx 20% complete for beta_02_R1.fastq.gz
+Approx 25% complete for beta_02_R1.fastq.gz
+Approx 30% complete for beta_02_R1.fastq.gz
+Approx 35% complete for beta_02_R1.fastq.gz
+Approx 40% complete for beta_02_R1.fastq.gz
+Approx 45% complete for beta_02_R1.fastq.gz
+Approx 50% complete for beta_02_R1.fastq.gz
+Approx 55% complete for beta_02_R1.fastq.gz
+Approx 60% complete for beta_02_R1.fastq.gz
+Approx 65% complete for beta_02_R1.fastq.gz
+Approx 70% complete for beta_02_R1.fastq.gz
+Approx 75% complete for beta_02_R1.fastq.gz
+Approx 80% complete for beta_02_R1.fastq.gz
+Approx 85% complete for beta_02_R1.fastq.gz
+Approx 90% complete for beta_02_R1.fastq.gz
+Approx 95% complete for beta_02_R1.fastq.gz
+Analysis complete for beta_02_R1.fastq.gz
+Started analysis of beta_02_R2.fastq.gz
+Approx 5% complete for beta_02_R2.fastq.gz
+Approx 10% complete for beta_02_R2.fastq.gz
+Approx 15% complete for beta_02_R2.fastq.gz
+Approx 20% complete for beta_02_R2.fastq.gz
+Approx 25% complete for beta_02_R2.fastq.gz
+Approx 30% complete for beta_02_R2.fastq.gz
+Approx 35% complete for beta_02_R2.fastq.gz
+Approx 40% complete for beta_02_R2.fastq.gz
+Approx 45% complete for beta_02_R2.fastq.gz
+Approx 50% complete for beta_02_R2.fastq.gz
+Approx 55% complete for beta_02_R2.fastq.gz
+Approx 60% complete for beta_02_R2.fastq.gz
+Approx 65% complete for beta_02_R2.fastq.gz
+Approx 70% complete for beta_02_R2.fastq.gz
+Approx 75% complete for beta_02_R2.fastq.gz
+Approx 80% complete for beta_02_R2.fastq.gz
+Approx 85% complete for beta_02_R2.fastq.gz
+Approx 90% complete for beta_02_R2.fastq.gz
+Approx 95% complete for beta_02_R2.fastq.gz
+Analysis complete for beta_02_R2.fastq.gz
+Started analysis of beta_03_R1.fastq.gz
+Approx 5% complete for beta_03_R1.fastq.gz
+Approx 10% complete for beta_03_R1.fastq.gz
+Approx 15% complete for beta_03_R1.fastq.gz
+Approx 20% complete for beta_03_R1.fastq.gz
+Approx 25% complete for beta_03_R1.fastq.gz
+Approx 30% complete for beta_03_R1.fastq.gz
+Approx 35% complete for beta_03_R1.fastq.gz
+Approx 40% complete for beta_03_R1.fastq.gz
+Approx 45% complete for beta_03_R1.fastq.gz
+Approx 50% complete for beta_03_R1.fastq.gz
+Approx 55% complete for beta_03_R1.fastq.gz
+Approx 60% complete for beta_03_R1.fastq.gz
+Approx 65% complete for beta_03_R1.fastq.gz
+Approx 70% complete for beta_03_R1.fastq.gz
+Approx 75% complete for beta_03_R1.fastq.gz
+Approx 80% complete for beta_03_R1.fastq.gz
+Approx 85% complete for beta_03_R1.fastq.gz
+Approx 90% complete for beta_03_R1.fastq.gz
+Approx 95% complete for beta_03_R1.fastq.gz
+Analysis complete for beta_03_R1.fastq.gz
+Started analysis of beta_03_R2.fastq.gz
+Approx 5% complete for beta_03_R2.fastq.gz
+Approx 10% complete for beta_03_R2.fastq.gz
+Approx 15% complete for beta_03_R2.fastq.gz
+Approx 20% complete for beta_03_R2.fastq.gz
+Approx 25% complete for beta_03_R2.fastq.gz
+Approx 30% complete for beta_03_R2.fastq.gz
+Approx 35% complete for beta_03_R2.fastq.gz
+Approx 40% complete for beta_03_R2.fastq.gz
+Approx 45% complete for beta_03_R2.fastq.gz
+Approx 50% complete for beta_03_R2.fastq.gz
+Approx 55% complete for beta_03_R2.fastq.gz
+Approx 60% complete for beta_03_R2.fastq.gz
+Approx 65% complete for beta_03_R2.fastq.gz
+Approx 70% complete for beta_03_R2.fastq.gz
+Approx 75% complete for beta_03_R2.fastq.gz
+Approx 80% complete for beta_03_R2.fastq.gz
+Approx 85% complete for beta_03_R2.fastq.gz
+Approx 90% complete for beta_03_R2.fastq.gz
+Approx 95% complete for beta_03_R2.fastq.gz
+Analysis complete for beta_03_R2.fastq.gz
+Started analysis of beta_04_R1.fastq.gz
+Approx 5% complete for beta_04_R1.fastq.gz
+Approx 10% complete for beta_04_R1.fastq.gz
+Approx 15% complete for beta_04_R1.fastq.gz
+Approx 20% complete for beta_04_R1.fastq.gz
+Approx 25% complete for beta_04_R1.fastq.gz
+Approx 30% complete for beta_04_R1.fastq.gz
+Approx 35% complete for beta_04_R1.fastq.gz
+Approx 40% complete for beta_04_R1.fastq.gz
+Approx 45% complete for beta_04_R1.fastq.gz
+Approx 50% complete for beta_04_R1.fastq.gz
+Approx 55% complete for beta_04_R1.fastq.gz
+Approx 60% complete for beta_04_R1.fastq.gz
+Approx 65% complete for beta_04_R1.fastq.gz
+Approx 70% complete for beta_04_R1.fastq.gz
+Approx 75% complete for beta_04_R1.fastq.gz
+Approx 80% complete for beta_04_R1.fastq.gz
+Approx 85% complete for beta_04_R1.fastq.gz
+Approx 90% complete for beta_04_R1.fastq.gz
+Approx 95% complete for beta_04_R1.fastq.gz
+Analysis complete for beta_04_R1.fastq.gz
+Started analysis of beta_04_R2.fastq.gz
+Approx 5% complete for beta_04_R2.fastq.gz
+Approx 10% complete for beta_04_R2.fastq.gz
+Approx 15% complete for beta_04_R2.fastq.gz
+Approx 20% complete for beta_04_R2.fastq.gz
+Approx 25% complete for beta_04_R2.fastq.gz
+Approx 30% complete for beta_04_R2.fastq.gz
+Approx 35% complete for beta_04_R2.fastq.gz
+Approx 40% complete for beta_04_R2.fastq.gz
+Approx 45% complete for beta_04_R2.fastq.gz
+Approx 50% complete for beta_04_R2.fastq.gz
+Approx 55% complete for beta_04_R2.fastq.gz
+Approx 60% complete for beta_04_R2.fastq.gz
+Approx 65% complete for beta_04_R2.fastq.gz
+Approx 70% complete for beta_04_R2.fastq.gz
+Approx 75% complete for beta_04_R2.fastq.gz
+Approx 80% complete for beta_04_R2.fastq.gz
+Approx 85% complete for beta_04_R2.fastq.gz
+Approx 90% complete for beta_04_R2.fastq.gz
+Approx 95% complete for beta_04_R2.fastq.gz
+Analysis complete for beta_04_R2.fastq.gz
+Started analysis of beta_05_R1.fastq.gz
+Approx 5% complete for beta_05_R1.fastq.gz
+Approx 10% complete for beta_05_R1.fastq.gz
+Approx 15% complete for beta_05_R1.fastq.gz
+Approx 20% complete for beta_05_R1.fastq.gz
+Approx 25% complete for beta_05_R1.fastq.gz
+Approx 30% complete for beta_05_R1.fastq.gz
+Approx 35% complete for beta_05_R1.fastq.gz
+Approx 40% complete for beta_05_R1.fastq.gz
+Approx 45% complete for beta_05_R1.fastq.gz
+Approx 50% complete for beta_05_R1.fastq.gz
+Approx 55% complete for beta_05_R1.fastq.gz
+Approx 60% complete for beta_05_R1.fastq.gz
+Approx 65% complete for beta_05_R1.fastq.gz
+Approx 70% complete for beta_05_R1.fastq.gz
+Approx 75% complete for beta_05_R1.fastq.gz
+Approx 80% complete for beta_05_R1.fastq.gz
+Approx 85% complete for beta_05_R1.fastq.gz
+Approx 90% complete for beta_05_R1.fastq.gz
+Approx 95% complete for beta_05_R1.fastq.gz
+Analysis complete for beta_05_R1.fastq.gz
+Started analysis of beta_05_R2.fastq.gz
+Approx 5% complete for beta_05_R2.fastq.gz
+Approx 10% complete for beta_05_R2.fastq.gz
+Approx 15% complete for beta_05_R2.fastq.gz
+Approx 20% complete for beta_05_R2.fastq.gz
+Approx 25% complete for beta_05_R2.fastq.gz
+Approx 30% complete for beta_05_R2.fastq.gz
+Approx 35% complete for beta_05_R2.fastq.gz
+Approx 40% complete for beta_05_R2.fastq.gz
+Approx 45% complete for beta_05_R2.fastq.gz
+Approx 50% complete for beta_05_R2.fastq.gz
+Approx 55% complete for beta_05_R2.fastq.gz
+Approx 60% complete for beta_05_R2.fastq.gz
+Approx 65% complete for beta_05_R2.fastq.gz
+Approx 70% complete for beta_05_R2.fastq.gz
+Approx 75% complete for beta_05_R2.fastq.gz
+Approx 80% complete for beta_05_R2.fastq.gz
+Approx 85% complete for beta_05_R2.fastq.gz
+Approx 90% complete for beta_05_R2.fastq.gz
+Approx 95% complete for beta_05_R2.fastq.gz
+Analysis complete for beta_05_R2.fastq.gz
+Started analysis of beta_06_R1.fastq.gz
+Approx 5% complete for beta_06_R1.fastq.gz
+Approx 10% complete for beta_06_R1.fastq.gz
+Approx 15% complete for beta_06_R1.fastq.gz
+Approx 20% complete for beta_06_R1.fastq.gz
+Approx 25% complete for beta_06_R1.fastq.gz
+Approx 30% complete for beta_06_R1.fastq.gz
+Approx 35% complete for beta_06_R1.fastq.gz
+Approx 40% complete for beta_06_R1.fastq.gz
+Approx 45% complete for beta_06_R1.fastq.gz
+Approx 50% complete for beta_06_R1.fastq.gz
+Approx 55% complete for beta_06_R1.fastq.gz
+Approx 60% complete for beta_06_R1.fastq.gz
+Approx 65% complete for beta_06_R1.fastq.gz
+Approx 70% complete for beta_06_R1.fastq.gz
+Approx 75% complete for beta_06_R1.fastq.gz
+Approx 80% complete for beta_06_R1.fastq.gz
+Approx 85% complete for beta_06_R1.fastq.gz
+Approx 90% complete for beta_06_R1.fastq.gz
+Approx 95% complete for beta_06_R1.fastq.gz
+Analysis complete for beta_06_R1.fastq.gz
+Started analysis of beta_06_R2.fastq.gz
+Approx 5% complete for beta_06_R2.fastq.gz
+Approx 10% complete for beta_06_R2.fastq.gz
+Approx 15% complete for beta_06_R2.fastq.gz
+Approx 20% complete for beta_06_R2.fastq.gz
+Approx 25% complete for beta_06_R2.fastq.gz
+Approx 30% complete for beta_06_R2.fastq.gz
+Approx 35% complete for beta_06_R2.fastq.gz
+Approx 40% complete for beta_06_R2.fastq.gz
+Approx 45% complete for beta_06_R2.fastq.gz
+Approx 50% complete for beta_06_R2.fastq.gz
+Approx 55% complete for beta_06_R2.fastq.gz
+Approx 60% complete for beta_06_R2.fastq.gz
+Approx 65% complete for beta_06_R2.fastq.gz
+Approx 70% complete for beta_06_R2.fastq.gz
+Approx 75% complete for beta_06_R2.fastq.gz
+Approx 80% complete for beta_06_R2.fastq.gz
+Approx 85% complete for beta_06_R2.fastq.gz
+Approx 90% complete for beta_06_R2.fastq.gz
+Approx 95% complete for beta_06_R2.fastq.gz
+Analysis complete for beta_06_R2.fastq.gz
+Started analysis of beta_07_R1.fastq.gz
+Approx 5% complete for beta_07_R1.fastq.gz
+Approx 10% complete for beta_07_R1.fastq.gz
+Approx 15% complete for beta_07_R1.fastq.gz
+Approx 20% complete for beta_07_R1.fastq.gz
+Approx 25% complete for beta_07_R1.fastq.gz
+Approx 30% complete for beta_07_R1.fastq.gz
+Approx 35% complete for beta_07_R1.fastq.gz
+Approx 40% complete for beta_07_R1.fastq.gz
+Approx 45% complete for beta_07_R1.fastq.gz
+Approx 50% complete for beta_07_R1.fastq.gz
+Approx 55% complete for beta_07_R1.fastq.gz
+Approx 60% complete for beta_07_R1.fastq.gz
+Approx 65% complete for beta_07_R1.fastq.gz
+Approx 70% complete for beta_07_R1.fastq.gz
+Approx 75% complete for beta_07_R1.fastq.gz
+Approx 80% complete for beta_07_R1.fastq.gz
+Approx 85% complete for beta_07_R1.fastq.gz
+Approx 90% complete for beta_07_R1.fastq.gz
+Approx 95% complete for beta_07_R1.fastq.gz
+Analysis complete for beta_07_R1.fastq.gz
+Started analysis of beta_07_R2.fastq.gz
+Approx 5% complete for beta_07_R2.fastq.gz
+Approx 10% complete for beta_07_R2.fastq.gz
+Approx 15% complete for beta_07_R2.fastq.gz
+Approx 20% complete for beta_07_R2.fastq.gz
+Approx 25% complete for beta_07_R2.fastq.gz
+Approx 30% complete for beta_07_R2.fastq.gz
+Approx 35% complete for beta_07_R2.fastq.gz
+Approx 40% complete for beta_07_R2.fastq.gz
+Approx 45% complete for beta_07_R2.fastq.gz
+Approx 50% complete for beta_07_R2.fastq.gz
+Approx 55% complete for beta_07_R2.fastq.gz
+Approx 60% complete for beta_07_R2.fastq.gz
+Approx 65% complete for beta_07_R2.fastq.gz
+Approx 70% complete for beta_07_R2.fastq.gz
+Approx 75% complete for beta_07_R2.fastq.gz
+Approx 80% complete for beta_07_R2.fastq.gz
+Approx 85% complete for beta_07_R2.fastq.gz
+Approx 90% complete for beta_07_R2.fastq.gz
+Approx 95% complete for beta_07_R2.fastq.gz
+Analysis complete for beta_07_R2.fastq.gz
+>>> Trimming paired-end sample: alpha_01
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+

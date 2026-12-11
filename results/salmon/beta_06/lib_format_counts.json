@@ -1,0 +1,26 @@
+{
+  "read_files": [
+    "/mnt/d/trp_islet_trimmed/beta_06_R1.trim.fastq.gz",
+    "/mnt/d/trp_islet_trimmed/beta_06_R2.trim.fastq.gz"
+  ],
+  "expected_format": "IU",
+  "compatible_fragment_ratio": 1.0,
+  "num_compatible_fragments": 11843590,
+  "num_incompatible_fragments": 0,
+  "num_assigned_fragments": 11843590,
+  "num_frags_with_concordant_consistent_mappings": 8578696,
+  "num_frags_with_inconsistent_or_orphan_mappings": 4046789,
+  "strand_mapping_bias": 0.5005048552833671,
+  "IU": 0,
+  "ISF": 4293679,
+  "ISR": 4285017,
+  "OU": 0,
+  "OSF": 0,
+  "OSR": 0,
+  "MU": 0,
+  "MSF": 0,
+  "MSR": 0,
+  "U": 0,
+  "SF": 1849192,
+  "SR": 2197597
+}

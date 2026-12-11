@@ -1,0 +1,31 @@
+# Raw sequencing & alignment artifacts
+data/raw/
+fastq/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.bam
+*.bai
+*.sam
+
+# Reference genome / transcriptome & Salmon index
+reference/
+gentrome/
+salmon_index/
+*.fa
+*.fa.gz
+*.fna
+*.fna.gz
+*.gtf
+*.gtf.gz
+*.gff3
+
+# R & OS temporary files
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.DS_Store
+Thumbs.db

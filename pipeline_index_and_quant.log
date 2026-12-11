@@ -1,0 +1,76 @@
+=== 1. Fix MultiQC for Python 3.6 & generate QC summary ===
+
+  /// MultiQC 🔍 | v1.17
+
+|           multiqc | Search path : /mnt/d/trp_islet_trimmed
+|         searching | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 156/156  
+|             fastp | Found 13 reports
+|            fastqc | Found 26 reports
+|           multiqc | Report      : ../../d/trp_islet_trimmed/multiqc/multiqc_report.html
+|           multiqc | Data        : ../../d/trp_islet_trimmed/multiqc/multiqc_data
+Traceback (most recent call last):
+  File "/home/mahabub/miniconda3/envs/trp-cli/bin/multiqc", line 10, in <module>
+    sys.exit(run_multiqc())
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/multiqc/__main__.py", line 23, in run_multiqc
+    multiqc.run_cli(prog_name="multiqc")
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/click/core.py", line 1137, in __call__
+    return self.main(*args, **kwargs)
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/rich_click/rich_click.py", line 566, in main
+    return super().main(*args, standalone_mode=False, **kwargs)
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/click/core.py", line 1062, in main
+    rv = self.invoke(ctx)
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/click/core.py", line 1404, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/click/core.py", line 763, in invoke
+    return __callback(*args, **kwargs)
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/multiqc/multiqc.py", line 298, in run_cli
+    multiqc_run = run(**kwargs)
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/multiqc/multiqc.py", line 1021, in run
+    copy_function=shutil.copyfile,
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/shutil.py", line 365, in copytree
+    raise Error(errors)
+shutil.Error: [('/tmp/tmpaaobkm5k/multiqc_data', '/mnt/d/trp_islet_trimmed/multiqc/multiqc_data', '[Errno 1] Operation not permitted')]
+ERROR conda.cli.main_run:execute(149): `conda run multiqc /mnt/d/trp_islet_trimmed -o /mnt/d/trp_islet_trimmed/multiqc` failed. (See above for error)
+MultiQC skipped (all 52 FastQC and 13 fastp reports are saved in results/qc/)
+=== 2. Rebuild GENCODE v49 Salmon decoy-aware index (v3+) ===
+[2m2026-12-11T02:20:18.923966Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m replaced 100008 non-ACGT base(s) with random bases
+[2m2026-12-11T02:20:18.924071Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m clipped poly-A tails from 4036 transcripts
+[2m2026-12-11T02:20:18.924076Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m removed 7093 transcripts that were exact sequence duplicates (use --keepDuplicates to retain them)
+[2m2026-12-11T02:20:18.990915Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m building compacted dBG (k=31, threads=4)
+[2m2026-12-11T02:20:19.002415Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS at start: current=460 MB, peak=2353 MB
+[2m2026-12-11T02:20:19.002458Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 1: Counting minimizer frequencies...
+[2m2026-12-11T02:20:19.002470Z[0m [32m INFO[0m [2mcf1_rs::minimizer[0m[2m:[0m Counting minimizer frequencies with m=15, w=17, k=31
+[2m2026-12-11T02:20:43.226826Z[0m [32m INFO[0m [2mcf1_rs::minimizer[0m[2m:[0m Histogram: 399197256 total minimizer occurrences across 65536 non-empty buckets
+[2m2026-12-11T02:20:43.229602Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P1: current=454 MB, peak=2353 MB
+[2m2026-12-11T02:20:43.229623Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 2: Partitioning minimizers and routing super k-mers...
+[2m2026-12-11T02:20:43.229681Z[0m [32m INFO[0m [2mcf1_rs::minimizer[0m[2m:[0m Partitioned into 128 bins (target 3118728/bin)
+[2m2026-12-11T02:20:43.229841Z[0m [32m INFO[0m [2mcf1_rs::superkmer[0m[2m:[0m Routing super k-mers to 128 bins with m=15, w=17
+[2m2026-12-11T02:21:50.110278Z[0m [32m INFO[0m [2mcf1_rs::superkmer[0m[2m:[0m Finished routing super k-mers to bin files
+[2m2026-12-11T02:21:50.112467Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P2: current=168 MB, peak=2353 MB
+[2m2026-12-11T02:21:50.112489Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 3: Building global MPHF...
+[2m2026-12-11T02:21:50.112535Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m Reading canonical k-mers from 128 bins
+[2m2026-12-11T02:21:50.114554Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m P3a: RSS before dedup: current=169 MB, peak=2353 MB
+[2m2026-12-11T02:21:54.118541Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m Building global MPHF by streaming distinct canonical k-mers (offline, clone_threshold=214748364, threads=4)
+[2m2026-12-11T02:50:09.129711Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m Total 2511447727 distinct canonical k-mers across 128 bins (per-bin: min=12592731, max=20444494, avg=19620685)
+[2m2026-12-11T02:50:09.140899Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m P3a: RSS after dedup: current=768 MB, peak=3076 MB
+[2m2026-12-11T02:50:09.140953Z[0m [32m INFO[0m [2mcf1_rs::mphf[0m[2m:[0m MPHF construction complete
+[2m2026-12-11T02:50:09.144664Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P3 MPHF: current=768 MB, peak=3076 MB
+[2m2026-12-11T02:50:09.793820Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P3 StateVector: current=2368 MB, peak=3076 MB
+[2m2026-12-11T02:50:10.777749Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 4: Classifying k-mer vertices...
+[2m2026-12-11T02:50:10.777843Z[0m [32m INFO[0m [2mcf1_rs::classify[0m[2m:[0m Phase 4: Classifying k-mer vertices
+[2m2026-12-11T02:51:19.197417Z[0m [32m INFO[0m [2mcf1_rs::classify[0m[2m:[0m Classification complete
+[2m2026-12-11T02:51:19.204569Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P4: current=2679 MB, peak=3221 MB
+[2m2026-12-11T02:51:19.204592Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Phase 5: Extracting unitigs and writing output...
+[2m2026-12-11T02:51:19.204628Z[0m [32m INFO[0m [2mcf1_rs::output[0m[2m:[0m Phase 5: Extracting unitigs and writing output
+[2m2026-12-11T02:53:39.891886Z[0m [32m INFO[0m [2mcf1_rs::output[0m[2m:[0m Extracted 37150183 unitigs, 2511447727 vertices, avg length 97
+[2m2026-12-11T02:53:39.945768Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m RSS after P5: current=2946 MB, peak=5062 MB
+[2m2026-12-11T02:53:39.979259Z[0m [32m INFO[0m [2mcf1_rs::output[0m[2m:[0m Wrote JSON output to /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/human_salmon_index_v3/cdbg.json
+[2m2026-12-11T02:53:39.979445Z[0m [32m INFO[0m [2mcf1_rs::pipeline[0m[2m:[0m Pipeline complete.
+[2m2026-12-11T02:53:39.980838Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m cDBG: 37150183 unitigs, 2511447727 distinct k-mers
+[2m2026-12-11T02:53:39.997492Z[0m [32m INFO[0m [2msalmon_index[0m[2m:[0m building piscem index (m=19)
+[2m2026-12-11T02:53:39.998476Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Parsing segment file: /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/human_salmon_index_v3/cdbg.cf_seg
+[2m2026-12-11T02:55:08.694958Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   37150183 segments
+[2m2026-12-11T02:55:08.695795Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m Parsing tilings in /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/human_salmon_index_v3/cdbg.cf_seq
+[2m2026-12-11T02:55:11.553148Z[0m [32m INFO[0m [2mpiscem_rs::index::build[0m[2m:[0m   28 short references from JSON
+/tmp/tmp8hqf_8_p: line 3:  3581 Killed                     salmon index -t /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/transcripts_and_decoys.fa.gz -d /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/decoys.txt --gencode -p 4 -i /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/human_salmon_index_v3
+ERROR conda.cli.main_run:execute(149): `conda run salmon index -t /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/transcripts_and_decoys.fa.gz -d /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/decoys.txt --gencode -p 4 -i /mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/human_salmon_index_v3` failed. (See above for error)

@@ -1,0 +1,15 @@
+{
+  "salmon_version": "2.12.0",
+  "index": "/mnt/d/D_Documents/salmon_rnaseq_workflow/inputs/human_salmon_index_v3",
+  "libType": "A",
+  "output": "results/salmon/beta_02",
+  "mates1": [
+    "/mnt/d/trp_islet_trimmed/beta_02_R1.trim.fastq.gz"
+  ],
+  "mates2": [
+    "/mnt/d/trp_islet_trimmed/beta_02_R2.trim.fastq.gz"
+  ],
+  "unmatedReads": [],
+  "threads": 4,
+  "sketch": false
+}

@@ -1,0 +1,1234 @@
+=== Verifying 26 raw FASTQ files & cleaning partial alpha_01 trim ===
+=== Step 2 (Resume): fastp Trimming, Trimmed FastQC & MultiQC ===
+>>> Trimming paired-end sample: alpha_01
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 42364056
+total bases: 3812765040
+Q20 bases: 3603553318(94.5129%)
+Q30 bases: 3294745291(86.4135%)
+
+Read2 before filtering:
+total reads: 42364056
+total bases: 3812765040
+Q20 bases: 3578564613(93.8575%)
+Q30 bases: 3234370300(84.83%)
+
+Read1 after filtering:
+total reads: 40187397
+total bases: 3609807842
+Q20 bases: 3473679474(96.2289%)
+Q30 bases: 3191288744(88.4061%)
+
+Read2 after filtering:
+total reads: 40187397
+total bases: 3609807842
+Q20 bases: 3448749628(95.5383%)
+Q30 bases: 3133844174(86.8147%)
+
+Filtering result:
+reads passed filter: 80374794
+reads failed due to low quality: 4351188
+reads failed due to too many N: 2130
+reads failed due to too short: 0
+reads with adapter trimmed: 1759158
+bases trimmed due to adapters: 14390928
+
+Duplication rate: 37.7465%
+
+Insert size peak (evaluated by paired-end reads): 121
+
+JSON report: /mnt/d/trp_islet_trimmed/alpha_01.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/alpha_01.fastp.html
+
+fastp -i data/fastq/alpha_01_R1.fastq.gz -I data/fastq/alpha_01_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/alpha_01_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/alpha_01_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/alpha_01.fastp.json --html /mnt/d/trp_islet_trimmed/alpha_01.fastp.html --thread 4 
+fastp v0.22.0, time used: 623 seconds
+>>> Trimming paired-end sample: alpha_03
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 40077602
+total bases: 4007760200
+Q20 bases: 3791418515(94.6019%)
+Q30 bases: 3504124334(87.4335%)
+
+Read2 before filtering:
+total reads: 40077602
+total bases: 4007760200
+Q20 bases: 3609315888(90.0582%)
+Q30 bases: 3211037807(80.1205%)
+
+Read1 after filtering:
+total reads: 36400029
+total bases: 3589747438
+Q20 bases: 3486394088(97.1209%)
+Q30 bases: 3251904027(90.5887%)
+
+Read2 after filtering:
+total reads: 36400029
+total bases: 3589733427
+Q20 bases: 3407057914(94.9112%)
+Q30 bases: 3054067408(85.0778%)
+
+Filtering result:
+reads passed filter: 72800058
+reads failed due to low quality: 7135116
+reads failed due to too many N: 218796
+reads failed due to too short: 1234
+reads with adapter trimmed: 8284959
+bases trimmed due to adapters: 104657573
+
+Duplication rate: 6.92872%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/alpha_03.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/alpha_03.fastp.html
+
+fastp -i data/fastq/alpha_03_R1.fastq.gz -I data/fastq/alpha_03_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/alpha_03_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/alpha_03_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/alpha_03.fastp.json --html /mnt/d/trp_islet_trimmed/alpha_03.fastp.html --thread 4 
+fastp v0.22.0, time used: 756 seconds
+>>> Trimming paired-end sample: alpha_04
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 41991390
+total bases: 3779225100
+Q20 bases: 3603362353(95.3466%)
+Q30 bases: 3324543090(87.9689%)
+
+Read2 before filtering:
+total reads: 41991390
+total bases: 3779225100
+Q20 bases: 3575945109(94.6211%)
+Q30 bases: 3270408410(86.5365%)
+
+Read1 after filtering:
+total reads: 40330630
+total bases: 3608679278
+Q20 bases: 3488288519(96.6639%)
+Q30 bases: 3231116992(89.5374%)
+
+Read2 after filtering:
+total reads: 40330630
+total bases: 3608679278
+Q20 bases: 3464240688(95.9975%)
+Q30 bases: 3182435730(88.1884%)
+
+Filtering result:
+reads passed filter: 80661260
+reads failed due to low quality: 3319376
+reads failed due to too many N: 2144
+reads failed due to too short: 0
+reads with adapter trimmed: 3012530
+bases trimmed due to adapters: 42492424
+
+Duplication rate: 25.3461%
+
+Insert size peak (evaluated by paired-end reads): 121
+
+JSON report: /mnt/d/trp_islet_trimmed/alpha_04.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/alpha_04.fastp.html
+
+fastp -i data/fastq/alpha_04_R1.fastq.gz -I data/fastq/alpha_04_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/alpha_04_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/alpha_04_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/alpha_04.fastp.json --html /mnt/d/trp_islet_trimmed/alpha_04.fastp.html --thread 4 
+fastp v0.22.0, time used: 709 seconds
+>>> Trimming paired-end sample: alpha_05
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 46493947
+total bases: 4649394700
+Q20 bases: 4385038353(94.3142%)
+Q30 bases: 4037344638(86.8359%)
+
+Read2 before filtering:
+total reads: 46493947
+total bases: 4649394700
+Q20 bases: 4184238174(89.9953%)
+Q30 bases: 3708161732(79.7558%)
+
+Read1 after filtering:
+total reads: 42223631
+total bases: 4135883840
+Q20 bases: 4010371480(96.9653%)
+Q30 bases: 3728226770(90.1434%)
+
+Read2 after filtering:
+total reads: 42223631
+total bases: 4135874122
+Q20 bases: 3922399302(94.8385%)
+Q30 bases: 3506511217(84.7828%)
+
+Filtering result:
+reads passed filter: 84447262
+reads failed due to low quality: 8291178
+reads failed due to too many N: 246860
+reads failed due to too short: 2594
+reads with adapter trimmed: 12719946
+bases trimmed due to adapters: 179467382
+
+Duplication rate: 12.6548%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/alpha_05.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/alpha_05.fastp.html
+
+fastp -i data/fastq/alpha_05_R1.fastq.gz -I data/fastq/alpha_05_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/alpha_05_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/alpha_05_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/alpha_05.fastp.json --html /mnt/d/trp_islet_trimmed/alpha_05.fastp.html --thread 4 
+fastp v0.22.0, time used: 776 seconds
+>>> Trimming paired-end sample: alpha_06
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 36506107
+total bases: 3650610700
+Q20 bases: 3460684238(94.7974%)
+Q30 bases: 3213582455(88.0286%)
+
+Read2 before filtering:
+total reads: 36506107
+total bases: 3650610700
+Q20 bases: 3330404650(91.2287%)
+Q30 bases: 2995932066(82.0666%)
+
+Read1 after filtering:
+total reads: 33422424
+total bases: 3293396605
+Q20 bases: 3201172602(97.1997%)
+Q30 bases: 2996027876(90.9708%)
+
+Read2 after filtering:
+total reads: 33422424
+total bases: 3293397726
+Q20 bases: 3144878064(95.4904%)
+Q30 bases: 2848807206(86.5006%)
+
+Filtering result:
+reads passed filter: 66844848
+reads failed due to low quality: 5928636
+reads failed due to too many N: 237914
+reads failed due to too short: 816
+reads with adapter trimmed: 8017092
+bases trimmed due to adapters: 101251937
+
+Duplication rate: 11.4618%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/alpha_06.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/alpha_06.fastp.html
+
+fastp -i data/fastq/alpha_06_R1.fastq.gz -I data/fastq/alpha_06_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/alpha_06_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/alpha_06_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/alpha_06.fastp.json --html /mnt/d/trp_islet_trimmed/alpha_06.fastp.html --thread 4 
+fastp v0.22.0, time used: 554 seconds
+>>> Trimming paired-end sample: alpha_07
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 48331817
+total bases: 4833181700
+Q20 bases: 4586058055(94.8869%)
+Q30 bases: 4264814715(88.2403%)
+
+Read2 before filtering:
+total reads: 48331817
+total bases: 4833181700
+Q20 bases: 4396062153(90.9559%)
+Q30 bases: 3950373022(81.7344%)
+
+Read1 after filtering:
+total reads: 44104251
+total bases: 4350943205
+Q20 bases: 4233192787(97.2937%)
+Q30 bases: 3968975161(91.221%)
+
+Read2 after filtering:
+total reads: 44104251
+total bases: 4350934271
+Q20 bases: 4150850209(95.4014%)
+Q30 bases: 3755716782(86.3198%)
+
+Filtering result:
+reads passed filter: 88208502
+reads failed due to low quality: 8135920
+reads failed due to too many N: 317830
+reads failed due to too short: 1382
+reads with adapter trimmed: 9067376
+bases trimmed due to adapters: 123094095
+
+Duplication rate: 13.2152%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/alpha_07.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/alpha_07.fastp.html
+
+fastp -i data/fastq/alpha_07_R1.fastq.gz -I data/fastq/alpha_07_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/alpha_07_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/alpha_07_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/alpha_07.fastp.json --html /mnt/d/trp_islet_trimmed/alpha_07.fastp.html --thread 4 
+fastp v0.22.0, time used: 715 seconds
+>>> Trimming paired-end sample: beta_01
+Detecting adapter sequence for read1...
+GGCCTCACTAAACCATCCAATCGGTAGTAGCGACGGGCGGTGTGTACAAAGGGCAGGGAC
+
+Detecting adapter sequence for read2...
+GGCCTCACTAAACCATCCAATCGGTAGTAGCGACGGGCGGTGTGTACAAAGGGCAGGGAC
+
+Read1 before filtering:
+total reads: 39751075
+total bases: 3577596750
+Q20 bases: 3366189214(94.0908%)
+Q30 bases: 3052770808(85.3302%)
+
+Read2 before filtering:
+total reads: 39751075
+total bases: 3577596750
+Q20 bases: 3346982053(93.5539%)
+Q30 bases: 2997866134(83.7955%)
+
+Read1 after filtering:
+total reads: 37293106
+total bases: 3351008608
+Q20 bases: 3214709973(95.9326%)
+Q30 bases: 2931064662(87.4681%)
+
+Read2 after filtering:
+total reads: 37293106
+total bases: 3350985651
+Q20 bases: 3191999116(95.2555%)
+Q30 bases: 2876111588(85.8288%)
+
+Filtering result:
+reads passed filter: 74586212
+reads failed due to low quality: 4279472
+reads failed due to too many N: 1848
+reads failed due to too short: 634618
+reads with adapter trimmed: 2007571
+bases trimmed due to adapters: 33162711
+
+Duplication rate: 49.1358%
+
+Insert size peak (evaluated by paired-end reads): 121
+
+JSON report: /mnt/d/trp_islet_trimmed/beta_01.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/beta_01.fastp.html
+
+fastp -i data/fastq/beta_01_R1.fastq.gz -I data/fastq/beta_01_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/beta_01_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/beta_01_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/beta_01.fastp.json --html /mnt/d/trp_islet_trimmed/beta_01.fastp.html --thread 4 
+fastp v0.22.0, time used: 530 seconds
+>>> Trimming paired-end sample: beta_02
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 39135814
+total bases: 3522223260
+Q20 bases: 3327107271(94.4604%)
+Q30 bases: 3035006683(86.1674%)
+
+Read2 before filtering:
+total reads: 39135814
+total bases: 3522223260
+Q20 bases: 3298780757(93.6562%)
+Q30 bases: 2969117633(84.2967%)
+
+Read1 after filtering:
+total reads: 37135380
+total bases: 3335485453
+Q20 bases: 3207476497(96.1622%)
+Q30 bases: 2940198139(88.149%)
+
+Read2 after filtering:
+total reads: 37135380
+total bases: 3335485453
+Q20 bases: 3179642202(95.3277%)
+Q30 bases: 2877572237(86.2715%)
+
+Filtering result:
+reads passed filter: 74270760
+reads failed due to low quality: 3999082
+reads failed due to too many N: 1786
+reads failed due to too short: 0
+reads with adapter trimmed: 1361122
+bases trimmed due to adapters: 13599236
+
+Duplication rate: 43.8696%
+
+Insert size peak (evaluated by paired-end reads): 135
+
+JSON report: /mnt/d/trp_islet_trimmed/beta_02.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/beta_02.fastp.html
+
+fastp -i data/fastq/beta_02_R1.fastq.gz -I data/fastq/beta_02_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/beta_02_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/beta_02_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/beta_02.fastp.json --html /mnt/d/trp_islet_trimmed/beta_02.fastp.html --thread 4 
+fastp v0.22.0, time used: 526 seconds
+>>> Trimming paired-end sample: beta_03
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 38003513
+total bases: 3800351300
+Q20 bases: 3601486296(94.7672%)
+Q30 bases: 3337488760(87.8205%)
+
+Read2 before filtering:
+total reads: 38003513
+total bases: 3800351300
+Q20 bases: 3442382732(90.5806%)
+Q30 bases: 3080530048(81.0591%)
+
+Read1 after filtering:
+total reads: 34669707
+total bases: 3397254829
+Q20 bases: 3301757703(97.189%)
+Q30 bases: 3087063988(90.8694%)
+
+Read2 after filtering:
+total reads: 34669707
+total bases: 3397242789
+Q20 bases: 3236752190(95.2759%)
+Q30 bases: 2920282692(85.9604%)
+
+Filtering result:
+reads passed filter: 69339414
+reads failed due to low quality: 6424186
+reads failed due to too many N: 242408
+reads failed due to too short: 1018
+reads with adapter trimmed: 9870699
+bases trimmed due to adapters: 144170351
+
+Duplication rate: 12.529%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/beta_03.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/beta_03.fastp.html
+
+fastp -i data/fastq/beta_03_R1.fastq.gz -I data/fastq/beta_03_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/beta_03_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/beta_03_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/beta_03.fastp.json --html /mnt/d/trp_islet_trimmed/beta_03.fastp.html --thread 4 
+fastp v0.22.0, time used: 544 seconds
+>>> Trimming paired-end sample: beta_04
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 13766302
+total bases: 1238967180
+Q20 bases: 1205304846(97.283%)
+Q30 bases: 1143250784(92.2745%)
+
+Read2 before filtering:
+total reads: 13766302
+total bases: 1238967180
+Q20 bases: 1188416784(95.92%)
+Q30 bases: 1120958611(90.4752%)
+
+Read1 after filtering:
+total reads: 13268214
+total bases: 1191397882
+Q20 bases: 1169629935(98.1729%)
+Q30 bases: 1112906668(93.4118%)
+
+Read2 after filtering:
+total reads: 13268214
+total bases: 1191397882
+Q20 bases: 1162701230(97.5913%)
+Q30 bases: 1099662173(92.3002%)
+
+Filtering result:
+reads passed filter: 26536428
+reads failed due to low quality: 990678
+reads failed due to too many N: 5498
+reads failed due to too short: 0
+reads with adapter trimmed: 311732
+bases trimmed due to adapters: 5520226
+
+Duplication rate: 10.004%
+
+Insert size peak (evaluated by paired-end reads): 149
+
+JSON report: /mnt/d/trp_islet_trimmed/beta_04.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/beta_04.fastp.html
+
+fastp -i data/fastq/beta_04_R1.fastq.gz -I data/fastq/beta_04_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/beta_04_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/beta_04_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/beta_04.fastp.json --html /mnt/d/trp_islet_trimmed/beta_04.fastp.html --thread 4 
+fastp v0.22.0, time used: 191 seconds
+>>> Trimming paired-end sample: beta_05
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 34767865
+total bases: 3476786500
+Q20 bases: 3293266190(94.7216%)
+Q30 bases: 3048370428(87.6778%)
+
+Read2 before filtering:
+total reads: 34767865
+total bases: 3476786500
+Q20 bases: 3151565269(90.6459%)
+Q30 bases: 2807400990(80.747%)
+
+Read1 after filtering:
+total reads: 31717432
+total bases: 3129356963
+Q20 bases: 3040104678(97.1479%)
+Q30 bases: 2837384234(90.6699%)
+
+Read2 after filtering:
+total reads: 31717432
+total bases: 3129343334
+Q20 bases: 2975489526(95.0835%)
+Q30 bases: 2668932593(85.2873%)
+
+Filtering result:
+reads passed filter: 63434864
+reads failed due to low quality: 5908224
+reads failed due to too many N: 192246
+reads failed due to too short: 396
+reads with adapter trimmed: 7149266
+bases trimmed due to adapters: 87807548
+
+Duplication rate: 15.2177%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/beta_05.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/beta_05.fastp.html
+
+fastp -i data/fastq/beta_05_R1.fastq.gz -I data/fastq/beta_05_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/beta_05_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/beta_05_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/beta_05.fastp.json --html /mnt/d/trp_islet_trimmed/beta_05.fastp.html --thread 4 
+fastp v0.22.0, time used: 491 seconds
+>>> Trimming paired-end sample: beta_06
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 41468118
+total bases: 4146811800
+Q20 bases: 3905387906(94.1781%)
+Q30 bases: 3594785134(86.6879%)
+
+Read2 before filtering:
+total reads: 41468118
+total bases: 4146811800
+Q20 bases: 3697351426(89.1613%)
+Q30 bases: 3270127195(78.8588%)
+
+Read1 after filtering:
+total reads: 37245253
+total bases: 3674544017
+Q20 bases: 3561681165(96.9285%)
+Q30 bases: 3311034003(90.1073%)
+
+Read2 after filtering:
+total reads: 37245253
+total bases: 3674516975
+Q20 bases: 3476998748(94.6246%)
+Q30 bases: 3100053646(84.3663%)
+
+Filtering result:
+reads passed filter: 74490506
+reads failed due to low quality: 8222922
+reads failed due to too many N: 221692
+reads failed due to too short: 1116
+reads with adapter trimmed: 8634493
+bases trimmed due to adapters: 104559475
+
+Duplication rate: 10.5019%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/beta_06.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/beta_06.fastp.html
+
+fastp -i data/fastq/beta_06_R1.fastq.gz -I data/fastq/beta_06_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/beta_06_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/beta_06_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/beta_06.fastp.json --html /mnt/d/trp_islet_trimmed/beta_06.fastp.html --thread 4 
+fastp v0.22.0, time used: 591 seconds
+>>> Trimming paired-end sample: beta_07
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 35479915
+total bases: 3547991500
+Q20 bases: 3370186407(94.9886%)
+Q30 bases: 3124835717(88.0734%)
+
+Read2 before filtering:
+total reads: 35479915
+total bases: 3547991500
+Q20 bases: 3222211287(90.8179%)
+Q30 bases: 2887526444(81.3848%)
+
+Read1 after filtering:
+total reads: 32485507
+total bases: 3199774185
+Q20 bases: 3111623976(97.2451%)
+Q30 bases: 2909462983(90.9271%)
+
+Read2 after filtering:
+total reads: 32485507
+total bases: 3199759129
+Q20 bases: 3051203388(95.3573%)
+Q30 bases: 2754257910(86.077%)
+
+Filtering result:
+reads passed filter: 64971014
+reads failed due to low quality: 5757978
+reads failed due to too many N: 230106
+reads failed due to too short: 732
+reads with adapter trimmed: 7920661
+bases trimmed due to adapters: 100880785
+
+Duplication rate: 17.9084%
+
+Insert size peak (evaluated by paired-end reads): 100
+
+JSON report: /mnt/d/trp_islet_trimmed/beta_07.fastp.json
+HTML report: /mnt/d/trp_islet_trimmed/beta_07.fastp.html
+
+fastp -i data/fastq/beta_07_R1.fastq.gz -I data/fastq/beta_07_R2.fastq.gz -o /mnt/d/trp_islet_trimmed/beta_07_R1.trim.fastq.gz -O /mnt/d/trp_islet_trimmed/beta_07_R2.trim.fastq.gz --detect_adapter_for_pe --json /mnt/d/trp_islet_trimmed/beta_07.fastp.json --html /mnt/d/trp_islet_trimmed/beta_07.fastp.html --thread 4 
+fastp v0.22.0, time used: 495 seconds
+>>> Running FastQC on trimmed reads
+Started analysis of alpha_01_R1.trim.fastq.gz
+Approx 5% complete for alpha_01_R1.trim.fastq.gz
+Approx 10% complete for alpha_01_R1.trim.fastq.gz
+Approx 15% complete for alpha_01_R1.trim.fastq.gz
+Approx 20% complete for alpha_01_R1.trim.fastq.gz
+Approx 25% complete for alpha_01_R1.trim.fastq.gz
+Approx 30% complete for alpha_01_R1.trim.fastq.gz
+Approx 35% complete for alpha_01_R1.trim.fastq.gz
+Approx 40% complete for alpha_01_R1.trim.fastq.gz
+Approx 45% complete for alpha_01_R1.trim.fastq.gz
+Approx 50% complete for alpha_01_R1.trim.fastq.gz
+Approx 55% complete for alpha_01_R1.trim.fastq.gz
+Approx 60% complete for alpha_01_R1.trim.fastq.gz
+Approx 65% complete for alpha_01_R1.trim.fastq.gz
+Approx 70% complete for alpha_01_R1.trim.fastq.gz
+Approx 75% complete for alpha_01_R1.trim.fastq.gz
+Approx 80% complete for alpha_01_R1.trim.fastq.gz
+Approx 85% complete for alpha_01_R1.trim.fastq.gz
+Approx 90% complete for alpha_01_R1.trim.fastq.gz
+Approx 95% complete for alpha_01_R1.trim.fastq.gz
+Analysis complete for alpha_01_R1.trim.fastq.gz
+Started analysis of alpha_01_R2.trim.fastq.gz
+Approx 5% complete for alpha_01_R2.trim.fastq.gz
+Approx 10% complete for alpha_01_R2.trim.fastq.gz
+Approx 15% complete for alpha_01_R2.trim.fastq.gz
+Approx 20% complete for alpha_01_R2.trim.fastq.gz
+Approx 25% complete for alpha_01_R2.trim.fastq.gz
+Approx 30% complete for alpha_01_R2.trim.fastq.gz
+Approx 35% complete for alpha_01_R2.trim.fastq.gz
+Approx 40% complete for alpha_01_R2.trim.fastq.gz
+Approx 45% complete for alpha_01_R2.trim.fastq.gz
+Approx 50% complete for alpha_01_R2.trim.fastq.gz
+Approx 55% complete for alpha_01_R2.trim.fastq.gz
+Approx 60% complete for alpha_01_R2.trim.fastq.gz
+Approx 65% complete for alpha_01_R2.trim.fastq.gz
+Approx 70% complete for alpha_01_R2.trim.fastq.gz
+Approx 75% complete for alpha_01_R2.trim.fastq.gz
+Approx 80% complete for alpha_01_R2.trim.fastq.gz
+Approx 85% complete for alpha_01_R2.trim.fastq.gz
+Approx 90% complete for alpha_01_R2.trim.fastq.gz
+Approx 95% complete for alpha_01_R2.trim.fastq.gz
+Analysis complete for alpha_01_R2.trim.fastq.gz
+Started analysis of alpha_03_R1.trim.fastq.gz
+Approx 5% complete for alpha_03_R1.trim.fastq.gz
+Approx 10% complete for alpha_03_R1.trim.fastq.gz
+Approx 15% complete for alpha_03_R1.trim.fastq.gz
+Approx 20% complete for alpha_03_R1.trim.fastq.gz
+Approx 25% complete for alpha_03_R1.trim.fastq.gz
+Approx 30% complete for alpha_03_R1.trim.fastq.gz
+Approx 35% complete for alpha_03_R1.trim.fastq.gz
+Approx 40% complete for alpha_03_R1.trim.fastq.gz
+Approx 45% complete for alpha_03_R1.trim.fastq.gz
+Approx 50% complete for alpha_03_R1.trim.fastq.gz
+Approx 55% complete for alpha_03_R1.trim.fastq.gz
+Approx 60% complete for alpha_03_R1.trim.fastq.gz
+Approx 65% complete for alpha_03_R1.trim.fastq.gz
+Approx 70% complete for alpha_03_R1.trim.fastq.gz
+Approx 75% complete for alpha_03_R1.trim.fastq.gz
+Approx 80% complete for alpha_03_R1.trim.fastq.gz
+Approx 85% complete for alpha_03_R1.trim.fastq.gz
+Approx 90% complete for alpha_03_R1.trim.fastq.gz
+Approx 95% complete for alpha_03_R1.trim.fastq.gz
+Analysis complete for alpha_03_R1.trim.fastq.gz
+Started analysis of alpha_03_R2.trim.fastq.gz
+Approx 5% complete for alpha_03_R2.trim.fastq.gz
+Approx 10% complete for alpha_03_R2.trim.fastq.gz
+Approx 15% complete for alpha_03_R2.trim.fastq.gz
+Approx 20% complete for alpha_03_R2.trim.fastq.gz
+Approx 25% complete for alpha_03_R2.trim.fastq.gz
+Approx 30% complete for alpha_03_R2.trim.fastq.gz
+Approx 35% complete for alpha_03_R2.trim.fastq.gz
+Approx 40% complete for alpha_03_R2.trim.fastq.gz
+Approx 45% complete for alpha_03_R2.trim.fastq.gz
+Approx 50% complete for alpha_03_R2.trim.fastq.gz
+Approx 55% complete for alpha_03_R2.trim.fastq.gz
+Approx 60% complete for alpha_03_R2.trim.fastq.gz
+Approx 65% complete for alpha_03_R2.trim.fastq.gz
+Approx 70% complete for alpha_03_R2.trim.fastq.gz
+Approx 75% complete for alpha_03_R2.trim.fastq.gz
+Approx 80% complete for alpha_03_R2.trim.fastq.gz
+Approx 85% complete for alpha_03_R2.trim.fastq.gz
+Approx 90% complete for alpha_03_R2.trim.fastq.gz
+Approx 95% complete for alpha_03_R2.trim.fastq.gz
+Analysis complete for alpha_03_R2.trim.fastq.gz
+Started analysis of alpha_04_R1.trim.fastq.gz
+Approx 5% complete for alpha_04_R1.trim.fastq.gz
+Approx 10% complete for alpha_04_R1.trim.fastq.gz
+Approx 15% complete for alpha_04_R1.trim.fastq.gz
+Approx 20% complete for alpha_04_R1.trim.fastq.gz
+Approx 25% complete for alpha_04_R1.trim.fastq.gz
+Approx 30% complete for alpha_04_R1.trim.fastq.gz
+Approx 35% complete for alpha_04_R1.trim.fastq.gz
+Approx 40% complete for alpha_04_R1.trim.fastq.gz
+Approx 45% complete for alpha_04_R1.trim.fastq.gz
+Approx 50% complete for alpha_04_R1.trim.fastq.gz
+Approx 55% complete for alpha_04_R1.trim.fastq.gz
+Approx 60% complete for alpha_04_R1.trim.fastq.gz
+Approx 65% complete for alpha_04_R1.trim.fastq.gz
+Approx 70% complete for alpha_04_R1.trim.fastq.gz
+Approx 75% complete for alpha_04_R1.trim.fastq.gz
+Approx 80% complete for alpha_04_R1.trim.fastq.gz
+Approx 85% complete for alpha_04_R1.trim.fastq.gz
+Approx 90% complete for alpha_04_R1.trim.fastq.gz
+Approx 95% complete for alpha_04_R1.trim.fastq.gz
+Analysis complete for alpha_04_R1.trim.fastq.gz
+Started analysis of alpha_04_R2.trim.fastq.gz
+Approx 5% complete for alpha_04_R2.trim.fastq.gz
+Approx 10% complete for alpha_04_R2.trim.fastq.gz
+Approx 15% complete for alpha_04_R2.trim.fastq.gz
+Approx 20% complete for alpha_04_R2.trim.fastq.gz
+Approx 25% complete for alpha_04_R2.trim.fastq.gz
+Approx 30% complete for alpha_04_R2.trim.fastq.gz
+Approx 35% complete for alpha_04_R2.trim.fastq.gz
+Approx 40% complete for alpha_04_R2.trim.fastq.gz
+Approx 45% complete for alpha_04_R2.trim.fastq.gz
+Approx 50% complete for alpha_04_R2.trim.fastq.gz
+Approx 55% complete for alpha_04_R2.trim.fastq.gz
+Approx 60% complete for alpha_04_R2.trim.fastq.gz
+Approx 65% complete for alpha_04_R2.trim.fastq.gz
+Approx 70% complete for alpha_04_R2.trim.fastq.gz
+Approx 75% complete for alpha_04_R2.trim.fastq.gz
+Approx 80% complete for alpha_04_R2.trim.fastq.gz
+Approx 85% complete for alpha_04_R2.trim.fastq.gz
+Approx 90% complete for alpha_04_R2.trim.fastq.gz
+Approx 95% complete for alpha_04_R2.trim.fastq.gz
+Analysis complete for alpha_04_R2.trim.fastq.gz
+Started analysis of alpha_05_R1.trim.fastq.gz
+Approx 5% complete for alpha_05_R1.trim.fastq.gz
+Approx 10% complete for alpha_05_R1.trim.fastq.gz
+Approx 15% complete for alpha_05_R1.trim.fastq.gz
+Approx 20% complete for alpha_05_R1.trim.fastq.gz
+Approx 25% complete for alpha_05_R1.trim.fastq.gz
+Approx 30% complete for alpha_05_R1.trim.fastq.gz
+Approx 35% complete for alpha_05_R1.trim.fastq.gz
+Approx 40% complete for alpha_05_R1.trim.fastq.gz
+Approx 45% complete for alpha_05_R1.trim.fastq.gz
+Approx 50% complete for alpha_05_R1.trim.fastq.gz
+Approx 55% complete for alpha_05_R1.trim.fastq.gz
+Approx 60% complete for alpha_05_R1.trim.fastq.gz
+Approx 65% complete for alpha_05_R1.trim.fastq.gz
+Approx 70% complete for alpha_05_R1.trim.fastq.gz
+Approx 75% complete for alpha_05_R1.trim.fastq.gz
+Approx 80% complete for alpha_05_R1.trim.fastq.gz
+Approx 85% complete for alpha_05_R1.trim.fastq.gz
+Approx 90% complete for alpha_05_R1.trim.fastq.gz
+Approx 95% complete for alpha_05_R1.trim.fastq.gz
+Analysis complete for alpha_05_R1.trim.fastq.gz
+Started analysis of alpha_05_R2.trim.fastq.gz
+Approx 5% complete for alpha_05_R2.trim.fastq.gz
+Approx 10% complete for alpha_05_R2.trim.fastq.gz
+Approx 15% complete for alpha_05_R2.trim.fastq.gz
+Approx 20% complete for alpha_05_R2.trim.fastq.gz
+Approx 25% complete for alpha_05_R2.trim.fastq.gz
+Approx 30% complete for alpha_05_R2.trim.fastq.gz
+Approx 35% complete for alpha_05_R2.trim.fastq.gz
+Approx 40% complete for alpha_05_R2.trim.fastq.gz
+Approx 45% complete for alpha_05_R2.trim.fastq.gz
+Approx 50% complete for alpha_05_R2.trim.fastq.gz
+Approx 55% complete for alpha_05_R2.trim.fastq.gz
+Approx 60% complete for alpha_05_R2.trim.fastq.gz
+Approx 65% complete for alpha_05_R2.trim.fastq.gz
+Approx 70% complete for alpha_05_R2.trim.fastq.gz
+Approx 75% complete for alpha_05_R2.trim.fastq.gz
+Approx 80% complete for alpha_05_R2.trim.fastq.gz
+Approx 85% complete for alpha_05_R2.trim.fastq.gz
+Approx 90% complete for alpha_05_R2.trim.fastq.gz
+Approx 95% complete for alpha_05_R2.trim.fastq.gz
+Approx 100% complete for alpha_05_R2.trim.fastq.gz
+Analysis complete for alpha_05_R2.trim.fastq.gz
+Started analysis of alpha_06_R1.trim.fastq.gz
+Approx 5% complete for alpha_06_R1.trim.fastq.gz
+Approx 10% complete for alpha_06_R1.trim.fastq.gz
+Approx 15% complete for alpha_06_R1.trim.fastq.gz
+Approx 20% complete for alpha_06_R1.trim.fastq.gz
+Approx 25% complete for alpha_06_R1.trim.fastq.gz
+Approx 30% complete for alpha_06_R1.trim.fastq.gz
+Approx 35% complete for alpha_06_R1.trim.fastq.gz
+Approx 40% complete for alpha_06_R1.trim.fastq.gz
+Approx 45% complete for alpha_06_R1.trim.fastq.gz
+Approx 50% complete for alpha_06_R1.trim.fastq.gz
+Approx 55% complete for alpha_06_R1.trim.fastq.gz
+Approx 60% complete for alpha_06_R1.trim.fastq.gz
+Approx 65% complete for alpha_06_R1.trim.fastq.gz
+Approx 70% complete for alpha_06_R1.trim.fastq.gz
+Approx 75% complete for alpha_06_R1.trim.fastq.gz
+Approx 80% complete for alpha_06_R1.trim.fastq.gz
+Approx 85% complete for alpha_06_R1.trim.fastq.gz
+Approx 90% complete for alpha_06_R1.trim.fastq.gz
+Approx 95% complete for alpha_06_R1.trim.fastq.gz
+Analysis complete for alpha_06_R1.trim.fastq.gz
+Started analysis of alpha_06_R2.trim.fastq.gz
+Approx 5% complete for alpha_06_R2.trim.fastq.gz
+Approx 10% complete for alpha_06_R2.trim.fastq.gz
+Approx 15% complete for alpha_06_R2.trim.fastq.gz
+Approx 20% complete for alpha_06_R2.trim.fastq.gz
+Approx 25% complete for alpha_06_R2.trim.fastq.gz
+Approx 30% complete for alpha_06_R2.trim.fastq.gz
+Approx 35% complete for alpha_06_R2.trim.fastq.gz
+Approx 40% complete for alpha_06_R2.trim.fastq.gz
+Approx 45% complete for alpha_06_R2.trim.fastq.gz
+Approx 50% complete for alpha_06_R2.trim.fastq.gz
+Approx 55% complete for alpha_06_R2.trim.fastq.gz
+Approx 60% complete for alpha_06_R2.trim.fastq.gz
+Approx 65% complete for alpha_06_R2.trim.fastq.gz
+Approx 70% complete for alpha_06_R2.trim.fastq.gz
+Approx 75% complete for alpha_06_R2.trim.fastq.gz
+Approx 80% complete for alpha_06_R2.trim.fastq.gz
+Approx 85% complete for alpha_06_R2.trim.fastq.gz
+Approx 90% complete for alpha_06_R2.trim.fastq.gz
+Approx 95% complete for alpha_06_R2.trim.fastq.gz
+Analysis complete for alpha_06_R2.trim.fastq.gz
+Started analysis of alpha_07_R1.trim.fastq.gz
+Approx 5% complete for alpha_07_R1.trim.fastq.gz
+Approx 10% complete for alpha_07_R1.trim.fastq.gz
+Approx 15% complete for alpha_07_R1.trim.fastq.gz
+Approx 20% complete for alpha_07_R1.trim.fastq.gz
+Approx 25% complete for alpha_07_R1.trim.fastq.gz
+Approx 30% complete for alpha_07_R1.trim.fastq.gz
+Approx 35% complete for alpha_07_R1.trim.fastq.gz
+Approx 40% complete for alpha_07_R1.trim.fastq.gz
+Approx 45% complete for alpha_07_R1.trim.fastq.gz
+Approx 50% complete for alpha_07_R1.trim.fastq.gz
+Approx 55% complete for alpha_07_R1.trim.fastq.gz
+Approx 60% complete for alpha_07_R1.trim.fastq.gz
+Approx 65% complete for alpha_07_R1.trim.fastq.gz
+Approx 70% complete for alpha_07_R1.trim.fastq.gz
+Approx 75% complete for alpha_07_R1.trim.fastq.gz
+Approx 80% complete for alpha_07_R1.trim.fastq.gz
+Approx 85% complete for alpha_07_R1.trim.fastq.gz
+Approx 90% complete for alpha_07_R1.trim.fastq.gz
+Approx 95% complete for alpha_07_R1.trim.fastq.gz
+Analysis complete for alpha_07_R1.trim.fastq.gz
+Started analysis of alpha_07_R2.trim.fastq.gz
+Approx 5% complete for alpha_07_R2.trim.fastq.gz
+Approx 10% complete for alpha_07_R2.trim.fastq.gz
+Approx 15% complete for alpha_07_R2.trim.fastq.gz
+Approx 20% complete for alpha_07_R2.trim.fastq.gz
+Approx 25% complete for alpha_07_R2.trim.fastq.gz
+Approx 30% complete for alpha_07_R2.trim.fastq.gz
+Approx 35% complete for alpha_07_R2.trim.fastq.gz
+Approx 40% complete for alpha_07_R2.trim.fastq.gz
+Approx 45% complete for alpha_07_R2.trim.fastq.gz
+Approx 50% complete for alpha_07_R2.trim.fastq.gz
+Approx 55% complete for alpha_07_R2.trim.fastq.gz
+Approx 60% complete for alpha_07_R2.trim.fastq.gz
+Approx 65% complete for alpha_07_R2.trim.fastq.gz
+Approx 70% complete for alpha_07_R2.trim.fastq.gz
+Approx 75% complete for alpha_07_R2.trim.fastq.gz
+Approx 80% complete for alpha_07_R2.trim.fastq.gz
+Approx 85% complete for alpha_07_R2.trim.fastq.gz
+Approx 90% complete for alpha_07_R2.trim.fastq.gz
+Approx 95% complete for alpha_07_R2.trim.fastq.gz
+Analysis complete for alpha_07_R2.trim.fastq.gz
+Started analysis of beta_01_R1.trim.fastq.gz
+Approx 5% complete for beta_01_R1.trim.fastq.gz
+Approx 10% complete for beta_01_R1.trim.fastq.gz
+Approx 15% complete for beta_01_R1.trim.fastq.gz
+Approx 20% complete for beta_01_R1.trim.fastq.gz
+Approx 25% complete for beta_01_R1.trim.fastq.gz
+Approx 30% complete for beta_01_R1.trim.fastq.gz
+Approx 35% complete for beta_01_R1.trim.fastq.gz
+Approx 40% complete for beta_01_R1.trim.fastq.gz
+Approx 45% complete for beta_01_R1.trim.fastq.gz
+Approx 50% complete for beta_01_R1.trim.fastq.gz
+Approx 55% complete for beta_01_R1.trim.fastq.gz
+Approx 60% complete for beta_01_R1.trim.fastq.gz
+Approx 65% complete for beta_01_R1.trim.fastq.gz
+Approx 70% complete for beta_01_R1.trim.fastq.gz
+Approx 75% complete for beta_01_R1.trim.fastq.gz
+Approx 80% complete for beta_01_R1.trim.fastq.gz
+Approx 85% complete for beta_01_R1.trim.fastq.gz
+Approx 90% complete for beta_01_R1.trim.fastq.gz
+Approx 95% complete for beta_01_R1.trim.fastq.gz
+Analysis complete for beta_01_R1.trim.fastq.gz
+Started analysis of beta_01_R2.trim.fastq.gz
+Approx 5% complete for beta_01_R2.trim.fastq.gz
+Approx 10% complete for beta_01_R2.trim.fastq.gz
+Approx 15% complete for beta_01_R2.trim.fastq.gz
+Approx 20% complete for beta_01_R2.trim.fastq.gz
+Approx 25% complete for beta_01_R2.trim.fastq.gz
+Approx 30% complete for beta_01_R2.trim.fastq.gz
+Approx 35% complete for beta_01_R2.trim.fastq.gz
+Approx 40% complete for beta_01_R2.trim.fastq.gz
+Approx 45% complete for beta_01_R2.trim.fastq.gz
+Approx 50% complete for beta_01_R2.trim.fastq.gz
+Approx 55% complete for beta_01_R2.trim.fastq.gz
+Approx 60% complete for beta_01_R2.trim.fastq.gz
+Approx 65% complete for beta_01_R2.trim.fastq.gz
+Approx 70% complete for beta_01_R2.trim.fastq.gz
+Approx 75% complete for beta_01_R2.trim.fastq.gz
+Approx 80% complete for beta_01_R2.trim.fastq.gz
+Approx 85% complete for beta_01_R2.trim.fastq.gz
+Approx 90% complete for beta_01_R2.trim.fastq.gz
+Approx 95% complete for beta_01_R2.trim.fastq.gz
+Analysis complete for beta_01_R2.trim.fastq.gz
+Started analysis of beta_02_R1.trim.fastq.gz
+Approx 5% complete for beta_02_R1.trim.fastq.gz
+Approx 10% complete for beta_02_R1.trim.fastq.gz
+Approx 15% complete for beta_02_R1.trim.fastq.gz
+Approx 20% complete for beta_02_R1.trim.fastq.gz
+Approx 25% complete for beta_02_R1.trim.fastq.gz
+Approx 30% complete for beta_02_R1.trim.fastq.gz
+Approx 35% complete for beta_02_R1.trim.fastq.gz
+Approx 40% complete for beta_02_R1.trim.fastq.gz
+Approx 45% complete for beta_02_R1.trim.fastq.gz
+Approx 50% complete for beta_02_R1.trim.fastq.gz
+Approx 55% complete for beta_02_R1.trim.fastq.gz
+Approx 60% complete for beta_02_R1.trim.fastq.gz
+Approx 65% complete for beta_02_R1.trim.fastq.gz
+Approx 70% complete for beta_02_R1.trim.fastq.gz
+Approx 75% complete for beta_02_R1.trim.fastq.gz
+Approx 80% complete for beta_02_R1.trim.fastq.gz
+Approx 85% complete for beta_02_R1.trim.fastq.gz
+Approx 90% complete for beta_02_R1.trim.fastq.gz
+Approx 95% complete for beta_02_R1.trim.fastq.gz
+Analysis complete for beta_02_R1.trim.fastq.gz
+Started analysis of beta_02_R2.trim.fastq.gz
+Approx 5% complete for beta_02_R2.trim.fastq.gz
+Approx 10% complete for beta_02_R2.trim.fastq.gz
+Approx 15% complete for beta_02_R2.trim.fastq.gz
+Approx 20% complete for beta_02_R2.trim.fastq.gz
+Approx 25% complete for beta_02_R2.trim.fastq.gz
+Approx 30% complete for beta_02_R2.trim.fastq.gz
+Approx 35% complete for beta_02_R2.trim.fastq.gz
+Approx 40% complete for beta_02_R2.trim.fastq.gz
+Approx 45% complete for beta_02_R2.trim.fastq.gz
+Approx 50% complete for beta_02_R2.trim.fastq.gz
+Approx 55% complete for beta_02_R2.trim.fastq.gz
+Approx 60% complete for beta_02_R2.trim.fastq.gz
+Approx 65% complete for beta_02_R2.trim.fastq.gz
+Approx 70% complete for beta_02_R2.trim.fastq.gz
+Approx 75% complete for beta_02_R2.trim.fastq.gz
+Approx 80% complete for beta_02_R2.trim.fastq.gz
+Approx 85% complete for beta_02_R2.trim.fastq.gz
+Approx 90% complete for beta_02_R2.trim.fastq.gz
+Approx 95% complete for beta_02_R2.trim.fastq.gz
+Analysis complete for beta_02_R2.trim.fastq.gz
+Started analysis of beta_03_R1.trim.fastq.gz
+Approx 5% complete for beta_03_R1.trim.fastq.gz
+Approx 10% complete for beta_03_R1.trim.fastq.gz
+Approx 15% complete for beta_03_R1.trim.fastq.gz
+Approx 20% complete for beta_03_R1.trim.fastq.gz
+Approx 25% complete for beta_03_R1.trim.fastq.gz
+Approx 30% complete for beta_03_R1.trim.fastq.gz
+Approx 35% complete for beta_03_R1.trim.fastq.gz
+Approx 40% complete for beta_03_R1.trim.fastq.gz
+Approx 45% complete for beta_03_R1.trim.fastq.gz
+Approx 50% complete for beta_03_R1.trim.fastq.gz
+Approx 55% complete for beta_03_R1.trim.fastq.gz
+Approx 60% complete for beta_03_R1.trim.fastq.gz
+Approx 65% complete for beta_03_R1.trim.fastq.gz
+Approx 70% complete for beta_03_R1.trim.fastq.gz
+Approx 75% complete for beta_03_R1.trim.fastq.gz
+Approx 80% complete for beta_03_R1.trim.fastq.gz
+Approx 85% complete for beta_03_R1.trim.fastq.gz
+Approx 90% complete for beta_03_R1.trim.fastq.gz
+Approx 95% complete for beta_03_R1.trim.fastq.gz
+Analysis complete for beta_03_R1.trim.fastq.gz
+Started analysis of beta_03_R2.trim.fastq.gz
+Approx 5% complete for beta_03_R2.trim.fastq.gz
+Approx 10% complete for beta_03_R2.trim.fastq.gz
+Approx 15% complete for beta_03_R2.trim.fastq.gz
+Approx 20% complete for beta_03_R2.trim.fastq.gz
+Approx 25% complete for beta_03_R2.trim.fastq.gz
+Approx 30% complete for beta_03_R2.trim.fastq.gz
+Approx 35% complete for beta_03_R2.trim.fastq.gz
+Approx 40% complete for beta_03_R2.trim.fastq.gz
+Approx 45% complete for beta_03_R2.trim.fastq.gz
+Approx 50% complete for beta_03_R2.trim.fastq.gz
+Approx 55% complete for beta_03_R2.trim.fastq.gz
+Approx 60% complete for beta_03_R2.trim.fastq.gz
+Approx 65% complete for beta_03_R2.trim.fastq.gz
+Approx 70% complete for beta_03_R2.trim.fastq.gz
+Approx 75% complete for beta_03_R2.trim.fastq.gz
+Approx 80% complete for beta_03_R2.trim.fastq.gz
+Approx 85% complete for beta_03_R2.trim.fastq.gz
+Approx 90% complete for beta_03_R2.trim.fastq.gz
+Approx 95% complete for beta_03_R2.trim.fastq.gz
+Analysis complete for beta_03_R2.trim.fastq.gz
+Started analysis of beta_04_R1.trim.fastq.gz
+Approx 5% complete for beta_04_R1.trim.fastq.gz
+Approx 10% complete for beta_04_R1.trim.fastq.gz
+Approx 15% complete for beta_04_R1.trim.fastq.gz
+Approx 20% complete for beta_04_R1.trim.fastq.gz
+Approx 25% complete for beta_04_R1.trim.fastq.gz
+Approx 30% complete for beta_04_R1.trim.fastq.gz
+Approx 35% complete for beta_04_R1.trim.fastq.gz
+Approx 40% complete for beta_04_R1.trim.fastq.gz
+Approx 45% complete for beta_04_R1.trim.fastq.gz
+Approx 50% complete for beta_04_R1.trim.fastq.gz
+Approx 55% complete for beta_04_R1.trim.fastq.gz
+Approx 60% complete for beta_04_R1.trim.fastq.gz
+Approx 65% complete for beta_04_R1.trim.fastq.gz
+Approx 70% complete for beta_04_R1.trim.fastq.gz
+Approx 75% complete for beta_04_R1.trim.fastq.gz
+Approx 80% complete for beta_04_R1.trim.fastq.gz
+Approx 85% complete for beta_04_R1.trim.fastq.gz
+Approx 90% complete for beta_04_R1.trim.fastq.gz
+Approx 95% complete for beta_04_R1.trim.fastq.gz
+Analysis complete for beta_04_R1.trim.fastq.gz
+Started analysis of beta_04_R2.trim.fastq.gz
+Approx 5% complete for beta_04_R2.trim.fastq.gz
+Approx 10% complete for beta_04_R2.trim.fastq.gz
+Approx 15% complete for beta_04_R2.trim.fastq.gz
+Approx 20% complete for beta_04_R2.trim.fastq.gz
+Approx 25% complete for beta_04_R2.trim.fastq.gz
+Approx 30% complete for beta_04_R2.trim.fastq.gz
+Approx 35% complete for beta_04_R2.trim.fastq.gz
+Approx 40% complete for beta_04_R2.trim.fastq.gz
+Approx 45% complete for beta_04_R2.trim.fastq.gz
+Approx 50% complete for beta_04_R2.trim.fastq.gz
+Approx 55% complete for beta_04_R2.trim.fastq.gz
+Approx 60% complete for beta_04_R2.trim.fastq.gz
+Approx 65% complete for beta_04_R2.trim.fastq.gz
+Approx 70% complete for beta_04_R2.trim.fastq.gz
+Approx 75% complete for beta_04_R2.trim.fastq.gz
+Approx 80% complete for beta_04_R2.trim.fastq.gz
+Approx 85% complete for beta_04_R2.trim.fastq.gz
+Approx 90% complete for beta_04_R2.trim.fastq.gz
+Approx 95% complete for beta_04_R2.trim.fastq.gz
+Analysis complete for beta_04_R2.trim.fastq.gz
+Started analysis of beta_05_R1.trim.fastq.gz
+Approx 5% complete for beta_05_R1.trim.fastq.gz
+Approx 10% complete for beta_05_R1.trim.fastq.gz
+Approx 15% complete for beta_05_R1.trim.fastq.gz
+Approx 20% complete for beta_05_R1.trim.fastq.gz
+Approx 25% complete for beta_05_R1.trim.fastq.gz
+Approx 30% complete for beta_05_R1.trim.fastq.gz
+Approx 35% complete for beta_05_R1.trim.fastq.gz
+Approx 40% complete for beta_05_R1.trim.fastq.gz
+Approx 45% complete for beta_05_R1.trim.fastq.gz
+Approx 50% complete for beta_05_R1.trim.fastq.gz
+Approx 55% complete for beta_05_R1.trim.fastq.gz
+Approx 60% complete for beta_05_R1.trim.fastq.gz
+Approx 65% complete for beta_05_R1.trim.fastq.gz
+Approx 70% complete for beta_05_R1.trim.fastq.gz
+Approx 75% complete for beta_05_R1.trim.fastq.gz
+Approx 80% complete for beta_05_R1.trim.fastq.gz
+Approx 85% complete for beta_05_R1.trim.fastq.gz
+Approx 90% complete for beta_05_R1.trim.fastq.gz
+Approx 95% complete for beta_05_R1.trim.fastq.gz
+Analysis complete for beta_05_R1.trim.fastq.gz
+Started analysis of beta_05_R2.trim.fastq.gz
+Approx 5% complete for beta_05_R2.trim.fastq.gz
+Approx 10% complete for beta_05_R2.trim.fastq.gz
+Approx 15% complete for beta_05_R2.trim.fastq.gz
+Approx 20% complete for beta_05_R2.trim.fastq.gz
+Approx 25% complete for beta_05_R2.trim.fastq.gz
+Approx 30% complete for beta_05_R2.trim.fastq.gz
+Approx 35% complete for beta_05_R2.trim.fastq.gz
+Approx 40% complete for beta_05_R2.trim.fastq.gz
+Approx 45% complete for beta_05_R2.trim.fastq.gz
+Approx 50% complete for beta_05_R2.trim.fastq.gz
+Approx 55% complete for beta_05_R2.trim.fastq.gz
+Approx 60% complete for beta_05_R2.trim.fastq.gz
+Approx 65% complete for beta_05_R2.trim.fastq.gz
+Approx 70% complete for beta_05_R2.trim.fastq.gz
+Approx 75% complete for beta_05_R2.trim.fastq.gz
+Approx 80% complete for beta_05_R2.trim.fastq.gz
+Approx 85% complete for beta_05_R2.trim.fastq.gz
+Approx 90% complete for beta_05_R2.trim.fastq.gz
+Approx 95% complete for beta_05_R2.trim.fastq.gz
+Analysis complete for beta_05_R2.trim.fastq.gz
+Started analysis of beta_06_R1.trim.fastq.gz
+Approx 5% complete for beta_06_R1.trim.fastq.gz
+Approx 10% complete for beta_06_R1.trim.fastq.gz
+Approx 15% complete for beta_06_R1.trim.fastq.gz
+Approx 20% complete for beta_06_R1.trim.fastq.gz
+Approx 25% complete for beta_06_R1.trim.fastq.gz
+Approx 30% complete for beta_06_R1.trim.fastq.gz
+Approx 35% complete for beta_06_R1.trim.fastq.gz
+Approx 40% complete for beta_06_R1.trim.fastq.gz
+Approx 45% complete for beta_06_R1.trim.fastq.gz
+Approx 50% complete for beta_06_R1.trim.fastq.gz
+Approx 55% complete for beta_06_R1.trim.fastq.gz
+Approx 60% complete for beta_06_R1.trim.fastq.gz
+Approx 65% complete for beta_06_R1.trim.fastq.gz
+Approx 70% complete for beta_06_R1.trim.fastq.gz
+Approx 75% complete for beta_06_R1.trim.fastq.gz
+Approx 80% complete for beta_06_R1.trim.fastq.gz
+Approx 85% complete for beta_06_R1.trim.fastq.gz
+Approx 90% complete for beta_06_R1.trim.fastq.gz
+Approx 95% complete for beta_06_R1.trim.fastq.gz
+Analysis complete for beta_06_R1.trim.fastq.gz
+Started analysis of beta_06_R2.trim.fastq.gz
+Approx 5% complete for beta_06_R2.trim.fastq.gz
+Approx 10% complete for beta_06_R2.trim.fastq.gz
+Approx 15% complete for beta_06_R2.trim.fastq.gz
+Approx 20% complete for beta_06_R2.trim.fastq.gz
+Approx 25% complete for beta_06_R2.trim.fastq.gz
+Approx 30% complete for beta_06_R2.trim.fastq.gz
+Approx 35% complete for beta_06_R2.trim.fastq.gz
+Approx 40% complete for beta_06_R2.trim.fastq.gz
+Approx 45% complete for beta_06_R2.trim.fastq.gz
+Approx 50% complete for beta_06_R2.trim.fastq.gz
+Approx 55% complete for beta_06_R2.trim.fastq.gz
+Approx 60% complete for beta_06_R2.trim.fastq.gz
+Approx 65% complete for beta_06_R2.trim.fastq.gz
+Approx 70% complete for beta_06_R2.trim.fastq.gz
+Approx 75% complete for beta_06_R2.trim.fastq.gz
+Approx 80% complete for beta_06_R2.trim.fastq.gz
+Approx 85% complete for beta_06_R2.trim.fastq.gz
+Approx 90% complete for beta_06_R2.trim.fastq.gz
+Approx 95% complete for beta_06_R2.trim.fastq.gz
+Analysis complete for beta_06_R2.trim.fastq.gz
+Started analysis of beta_07_R1.trim.fastq.gz
+Approx 5% complete for beta_07_R1.trim.fastq.gz
+Approx 10% complete for beta_07_R1.trim.fastq.gz
+Approx 15% complete for beta_07_R1.trim.fastq.gz
+Approx 20% complete for beta_07_R1.trim.fastq.gz
+Approx 25% complete for beta_07_R1.trim.fastq.gz
+Approx 30% complete for beta_07_R1.trim.fastq.gz
+Approx 35% complete for beta_07_R1.trim.fastq.gz
+Approx 40% complete for beta_07_R1.trim.fastq.gz
+Approx 45% complete for beta_07_R1.trim.fastq.gz
+Approx 50% complete for beta_07_R1.trim.fastq.gz
+Approx 55% complete for beta_07_R1.trim.fastq.gz
+Approx 60% complete for beta_07_R1.trim.fastq.gz
+Approx 65% complete for beta_07_R1.trim.fastq.gz
+Approx 70% complete for beta_07_R1.trim.fastq.gz
+Approx 75% complete for beta_07_R1.trim.fastq.gz
+Approx 80% complete for beta_07_R1.trim.fastq.gz
+Approx 85% complete for beta_07_R1.trim.fastq.gz
+Approx 90% complete for beta_07_R1.trim.fastq.gz
+Approx 95% complete for beta_07_R1.trim.fastq.gz
+Analysis complete for beta_07_R1.trim.fastq.gz
+Started analysis of beta_07_R2.trim.fastq.gz
+Approx 5% complete for beta_07_R2.trim.fastq.gz
+Approx 10% complete for beta_07_R2.trim.fastq.gz
+Approx 15% complete for beta_07_R2.trim.fastq.gz
+Approx 20% complete for beta_07_R2.trim.fastq.gz
+Approx 25% complete for beta_07_R2.trim.fastq.gz
+Approx 30% complete for beta_07_R2.trim.fastq.gz
+Approx 35% complete for beta_07_R2.trim.fastq.gz
+Approx 40% complete for beta_07_R2.trim.fastq.gz
+Approx 45% complete for beta_07_R2.trim.fastq.gz
+Approx 50% complete for beta_07_R2.trim.fastq.gz
+Approx 55% complete for beta_07_R2.trim.fastq.gz
+Approx 60% complete for beta_07_R2.trim.fastq.gz
+Approx 65% complete for beta_07_R2.trim.fastq.gz
+Approx 70% complete for beta_07_R2.trim.fastq.gz
+Approx 75% complete for beta_07_R2.trim.fastq.gz
+Approx 80% complete for beta_07_R2.trim.fastq.gz
+Approx 85% complete for beta_07_R2.trim.fastq.gz
+Approx 90% complete for beta_07_R2.trim.fastq.gz
+Approx 95% complete for beta_07_R2.trim.fastq.gz
+Analysis complete for beta_07_R2.trim.fastq.gz
+>>> Aggregating QC with MultiQC
+Traceback (most recent call last):
+  File "/home/mahabub/miniconda3/envs/trp-cli/bin/multiqc", line 6, in <module>
+    from multiqc.__main__ import run_multiqc
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/multiqc/__init__.py", line 16, in <module>
+    from .multiqc import run
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/multiqc/multiqc.py", line 25, in <module>
+    import rich_click as click
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/rich_click/__init__.py", line 16, in <module>
+    from rich_click.rich_command import RichCommand
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/rich_click/rich_command.py", line 5, in <module>
+    from rich_click.rich_click import rich_abort_error, rich_format_error, rich_format_help
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/rich_click/rich_click.py", line 5, in <module>
+    import rich.markdown
+  File "/home/mahabub/miniconda3/envs/trp-cli/lib/python3.6/site-packages/rich/markdown.py", line 1
+    from __future__ import annotations
+    ^
+SyntaxError: future feature annotations is not defined
+ERROR conda.cli.main_run:execute(149): `conda run bash -c 
+  set -euo pipefail
+  INDIR="data/fastq"
+  OUTDIR="/mnt/d/trp_islet_trimmed"
+  mkdir -p "$OUTDIR" "$OUTDIR/fastqc_trimmed"
+
+  for r1 in "$INDIR"/*_R1.fastq.gz; do
+    [[ -e "$r1" ]] || continue
+    base=$(basename "$r1" _R1.fastq.gz)
+    r2="$INDIR/${base}_R2.fastq.gz"
+    echo ">>> Trimming paired-end sample: $base"
+    fastp \
+      -i "$r1" -I "$r2" \
+      -o "$OUTDIR/${base}_R1.trim.fastq.gz" -O "$OUTDIR/${base}_R2.trim.fastq.gz" \
+      --detect_adapter_for_pe \
+      --json "$OUTDIR/${base}.fastp.json" \
+      --html "$OUTDIR/${base}.fastp.html" \
+      --thread 4
+  done
+
+  echo ">>> Running FastQC on trimmed reads"
+  fastqc "$OUTDIR"/*.trim.fastq.gz --outdir "$OUTDIR/fastqc_trimmed" -t 4
+
+  echo ">>> Aggregating QC with MultiQC"
+  multiqc "$OUTDIR" -o "$OUTDIR/multiqc"
+` failed. (See above for error)

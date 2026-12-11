@@ -1,0 +1,5 @@
+Framework,Isoforms_Tested,Hits_FDR_05,Top_Hits
+1. Unblocked Wilcoxon (Baseline),226,0,None (n=6 vs 7 Wilcoxon ceiling: p_adj=0.097)
+2. Donor-Blocked Moderated LM (Primary),130,4,"TRPM3-202, TRPM3-212, TRPC4-206, TRPM3-218"
+3. TruSeq + Ovation Inverse-Variance Meta,130,18,"TRPV4-205, TRPM3-202, MCOLN2-209, TRPV2-208, TRPC4-206, TRPM5-203, TRPM3-212, TRPC7-201, TRPM3-218, TRPM3-221, TRPM4-213, TRPM7-210, TRPC5-201, TRPM3-219, TRPM3-226, TRPM3-217, TRPV2-201, TRPC1-205"
+4. Strict Expression Filter (TPM >= 0.5),84,4,"TRPM3-202, TRPM3-212, TRPC4-206, TRPM3-218"
