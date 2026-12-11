@@ -1,0 +1,5 @@
+isoform,gene,cell_bias,aa_len,fdr_label,has_S1_S4,has_Pore_S5_S6,has_TRP_Box,has_CoiledCoil,predicted_channel_competence
+TRPM3-202,TRPM3,Beta-enriched,1711,"log2FC = -8.11, FDR = 2.3e-4",TRUE,TRUE,TRUE,TRUE,"Pore-forming, tetramerization-competent channel subunit"
+TRPM3-218,TRPM3,Beta-enriched,1719,"log2FC = -6.75, FDR = 0.0081",TRUE,TRUE,TRUE,TRUE,"Pore-forming, tetramerization-competent channel subunit"
+TRPM3-212,TRPM3,Truncated (Beta/Alpha),275,"log2FC = -2.76, FDR = 0.0081 (Truncated)",FALSE,FALSE,FALSE,FALSE,Pore-deficient N-terminal fragment (non-conducting)
+TRPC4-206,TRPC4,Alpha-enriched,977,"log2FC = +5.32, FDR = 0.0081",TRUE,TRUE,TRUE,TRUE,"Pore-forming, tetramerization-competent channel subunit"
