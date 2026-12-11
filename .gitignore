@@ -22,7 +22,9 @@ salmon_index/
 *.gtf.gz
 *.gff3
 
-# R & OS temporary files
+# Execution logs & temporary OS/R files
+logs/
+*.log
 .Rhistory
 .RData
 .Rproj.user/
