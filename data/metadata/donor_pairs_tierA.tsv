@@ -1,0 +1,47 @@
+cohort	donor_id	condition	age_years	sex	alpha_sample	beta_sample	status	include_primary	pairing_evidence
+GSE106148_116559	VU_26F	ND	26	female	GSM2830484	GSM3242807	paired	yes	age+sex identical to a GSE106148 alpha donor - verify
+GSE106148_116559	VU_35F	ND	35	female	GSM2830482	GSM3242808	paired	yes	age+sex identical to a GSE106148 alpha donor - verify
+GSE106148_116559	VU_49F	ND	49	female	GSM2830486	GSM3242809	paired	yes	age+sex identical to a GSE106148 alpha donor - verify
+GSE106148_116559	VU_50M	ND	50	male	GSM2830485	GSM3242810	paired	yes	age+sex identical to a GSE106148 alpha donor - verify
+GSE106148_116559	VU_55M	ND	55	male	GSM2830483	GSM3242811	paired	yes	age+sex identical to a GSE106148 alpha donor - verify
+GSE106148_116559	VU_T1D_14F	T1D	14	female	GSM2830487		alpha_only	disease	T1D, alpha only
+GSE106148_116559	VU_T1D_23M	T1D	23	male	GSM2830489		alpha_only	disease	T1D, alpha only
+GSE106148_116559	VU_T1D_30M	T1D	30	male	GSM2830488		alpha_only	disease	T1D, alpha only
+GSE57973	ARDA_0.8y	ND	0.8		GSM1398983	GSM1398984	paired	secondary	unique donor age in series - verify in Arda 2016 Table S1
+GSE57973	ARDA_1.4y	ND	1.4		GSM1398986	GSM1398985	paired	secondary	unique donor age in series - verify in Arda 2016 Table S1
+GSE57973	ARDA_28y	ND	28		GSM1398967	GSM1398968	paired	yes	unique donor age in series - verify in Arda 2016 Table S1
+GSE57973	ARDA_33y	ND	33		GSM1398962	GSM1398966	paired	yes	unique donor age in series - verify in Arda 2016 Table S1
+GSE57973	ARDA_40y	ND	40		GSM1398964	GSM1398965	paired	yes	unique donor age in series - verify in Arda 2016 Table S1
+GSE57973	ARDA_48y	ND	48		GSM1398976	GSM1398977	paired	yes	unique donor age in series - verify in Arda 2016 Table S1
+GSE57973	ARDA_5yA	ND	5		GSM1398973	GSM1398974	paired	secondary	two 5-y donors; split by consecutive RSq numbers - verify
+GSE57973	ARDA_5yB	ND	5		GSM1398981	GSM1398982	paired	secondary	two 5-y donors; split by consecutive RSq numbers - verify
+GSE57973	ARDA_66y	ND	66		GSM1398970	GSM1398971	paired	yes	unique donor age in series - verify in Arda 2016 Table S1
+GSE57973	ARDA_6y	ND	6		GSM1398988	GSM1398987	paired	secondary	unique donor age in series - verify in Arda 2016 Table S1
+GSE67543	BLOD_D01	ND			GSM1649198	GSM1649191	paired	yes	title number = donor number (as in discovery analysis)
+GSE67543	BLOD_D02	ND				GSM1649192	beta_only	yes	title number = donor number (as in discovery analysis)
+GSE67543	BLOD_D03	ND			GSM1649199	GSM1649193	paired	yes	title number = donor number (as in discovery analysis)
+GSE67543	BLOD_D04	ND			GSM1649200	GSM1649194	paired	yes	title number = donor number (as in discovery analysis)
+GSE67543	BLOD_D05	ND			GSM1649201	GSM1649195	paired	yes	title number = donor number (as in discovery analysis)
+GSE67543	BLOD_D06	ND			GSM1649202	GSM1649196	paired	yes	title number = donor number (as in discovery analysis)
+GSE67543	BLOD_D07	ND			GSM1649203	GSM1649197	paired	yes	title number = donor number (as in discovery analysis)
+GSE67543	BLOD_fetal_alpha_1	fetal	fetal		GSM1649204		alpha_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_alpha_2	fetal	fetal		GSM1649205		alpha_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_alpha_3	fetal	fetal		GSM1649206		alpha_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_alpha_4	fetal	fetal		GSM1649207		alpha_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_alpha_5	fetal	fetal		GSM1649208		alpha_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_beta_1	fetal	fetal			GSM1649209	beta_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_beta_2	fetal	fetal			GSM1649210	beta_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_beta_3	fetal	fetal			GSM1649211	beta_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_beta_4	fetal	fetal			GSM1649212	beta_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_beta_5	fetal	fetal			GSM1649213	beta_only	no	fetal donor pairing unknown - not assumed
+GSE67543	BLOD_fetal_beta_6	fetal	fetal			GSM1649214	beta_only	no	fetal donor pairing unknown - not assumed
+GSE76268	ABC3413	ND			GSM1978251		alpha_only	yes	GEO 'donor' field
+GSE76268	ABEF248	ND				GSM1978258	beta_only	yes	GEO 'donor' field
+GSE76268	ABEL098	ND			GSM1978252	GSM1978259	paired	yes	GEO 'donor' field
+GSE76268	CITH053	ND			GSM1217954	GSM1978260	paired	yes	GEO 'donor' field
+GSE76268	CITH068	ND			GSM1978253	GSM1978261	paired	yes	GEO 'donor' field
+GSE76268	CITH070	ND			GSM1978254	GSM1978262	paired	yes	GEO 'donor' field
+GSE76268	ICRH025	ND			GSM1978255	GSM1978263	paired	yes	GEO 'donor' field
+GSE76268	ICRH039	ND			GSM1978256		alpha_only	yes	GEO 'donor' field
+GSE76268	ICRH041	ND			GSM1978257	GSM1978264	paired	yes	GEO 'donor' field
+GSE76268	ICRH057	ND				GSM1978265	beta_only	yes	GEO 'donor' field
